@@ -1,0 +1,4 @@
+{{- $id := printf "mermaid-%d" .Ordinal -}}
+<figure class="mermaid-figure">
+  <pre class="mermaid" id="{{ $id }}">{{ .Inner }}</pre>
+</figure>

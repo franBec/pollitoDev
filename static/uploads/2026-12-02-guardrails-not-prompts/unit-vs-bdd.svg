@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">A unit test and a BDD scenario side by side</title>
+  <desc id="desc">A unit test checks one function against several mocks. A BDD scenario drives a real browser through the app and a real database, with only third parties mocked.</desc>
+  <rect width="960" height="440" fill="#f7f5f0"/>
+
+  <text x="480" y="38" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#1b2430">Two different questions</text>
+  <text x="480" y="62" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#5b6b7c">one checks a function. The other checks the thing a user does.</text>
+
+  <!-- left panel -->
+  <rect x="30" y="86" width="430" height="322" rx="10" fill="#ffffff" stroke="#9fb0c1" stroke-width="1.5"/>
+  <text x="245" y="116" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#1b2430">unit test</text>
+  <text x="245" y="138" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#5b6b7c">one function, ideal conditions</text>
+
+  <rect x="160" y="170" width="170" height="54" rx="7" fill="#fbf1d9" stroke="#b45309" stroke-width="1.5"/>
+  <text x="245" y="193" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#1b2430">the function</text>
+  <text x="245" y="212" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5b6b7c">input in, output out</text>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect x="54" y="270" width="98" height="50" rx="6" fill="#eef2ee" stroke="#7d97ae" stroke-width="1.3"/>
+    <text x="103" y="300" text-anchor="middle" font-size="12" fill="#1b2430">mock A</text>
+    <rect x="196" y="270" width="98" height="50" rx="6" fill="#eef2ee" stroke="#7d97ae" stroke-width="1.3"/>
+    <text x="245" y="300" text-anchor="middle" font-size="12" fill="#1b2430">mock B</text>
+    <rect x="338" y="270" width="98" height="50" rx="6" fill="#eef2ee" stroke="#7d97ae" stroke-width="1.3"/>
+    <text x="387" y="300" text-anchor="middle" font-size="12" fill="#1b2430">mock C</text>
+  </g>
+  <g stroke="#9fb0c1" stroke-width="1.4" stroke-dasharray="5 4">
+    <line x1="245" y1="224" x2="103" y2="270"/>
+    <line x1="245" y1="224" x2="245" y2="270"/>
+    <line x1="245" y1="224" x2="387" y2="270"/>
+  </g>
+
+  <text x="245" y="352" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#5b6b7c">passes when the function matches the mocks</text>
+  <text x="245" y="374" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#5b6b7c">useful for adapters and pure rules</text>
+
+  <!-- right panel -->
+  <rect x="500" y="86" width="430" height="322" rx="10" fill="#ffffff" stroke="#9fb0c1" stroke-width="1.5"/>
+  <text x="715" y="116" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#1b2430">BDD scenario</text>
+  <text x="715" y="138" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#5b6b7c">the whole flow, fake third parties</text>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect x="522" y="176" width="106" height="58" rx="7" fill="#e7eff5" stroke="#7d97ae" stroke-width="1.4"/>
+    <text x="575" y="201" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b2430">browser</text>
+    <text x="575" y="220" text-anchor="middle" font-size="10.5" fill="#5b6b7c">Playwright</text>
+
+    <rect x="660" y="176" width="106" height="58" rx="7" fill="#e7eff5" stroke="#7d97ae" stroke-width="1.4"/>
+    <text x="713" y="201" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b2430">the app</text>
+    <text x="713" y="220" text-anchor="middle" font-size="10.5" fill="#5b6b7c">Next server</text>
+
+    <rect x="798" y="176" width="106" height="58" rx="7" fill="#e7eff5" stroke="#7d97ae" stroke-width="1.4"/>
+    <text x="851" y="201" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b2430">Postgres</text>
+    <text x="851" y="220" text-anchor="middle" font-size="10.5" fill="#5b6b7c">real database</text>
+  </g>
+  <g stroke="#5b6b7c" stroke-width="1.6" fill="#5b6b7c">
+    <line x1="628" y1="205" x2="652" y2="205"/><polygon points="652,200 661,205 652,210"/>
+    <line x1="766" y1="205" x2="790" y2="205"/><polygon points="790,200 799,205 790,210"/>
+  </g>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect x="522" y="282" width="118" height="44" rx="6" fill="#fbf1d9" stroke="#b45309" stroke-width="1.2"/>
+    <text x="581" y="309" text-anchor="middle" font-size="11" fill="#1b2430">fixture LLM</text>
+    <rect x="656" y="282" width="118" height="44" rx="6" fill="#fbf1d9" stroke="#b45309" stroke-width="1.2"/>
+    <text x="715" y="309" text-anchor="middle" font-size="11" fill="#1b2430">mock email</text>
+    <rect x="790" y="282" width="118" height="44" rx="6" fill="#fbf1d9" stroke="#b45309" stroke-width="1.2"/>
+    <text x="849" y="309" text-anchor="middle" font-size="11" fill="#1b2430">mock insurer</text>
+  </g>
+  <g stroke="#b45309" stroke-width="1.3" stroke-dasharray="5 4">
+    <line x1="581" y1="282" x2="670" y2="236"/>
+    <line x1="715" y1="282" x2="713" y2="236"/>
+    <line x1="849" y1="282" x2="756" y2="236"/>
+  </g>
+
+  <text x="715" y="352" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#5b6b7c">passes when the user can complete the flow</text>
+  <text x="715" y="374" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#5b6b7c">the slow, paid parts are the only fakes</text>
+</svg>
