@@ -104,11 +104,11 @@ At the start of 2027 I'm moving back to Argentina. San Juan, my mom's town, is t
 
 ## Education
 
-**Universidad Nacional de San Luis** — 2018 to 2021
+**Universidad Nacional de San Luis**: 2018 to 2021
 
 Computer Engineering. Coursework completed, degree not finished. GPA 7.58/10. I dropped out when I got a full-time job at runaID.
 
-**Colegio Central Universitario "Mariano Moreno" (UNSJ)** — 2011 to 2017
+**Colegio Central Universitario "Mariano Moreno" (UNSJ)**: 2011 to 2017
 
 Bachiller en Ciencias Naturales. A high school diploma, not a university degree, even if the name sounds fancy.
 
@@ -118,9 +118,9 @@ I keep an archive of my UNSL coursework, exams, and study guides in a [public Dr
 
 ## Languages
 
-- **Spanish** — native
-- **English** — C2 Proficient (EF SET). Before that, six years at Instituto Cambridge in San Juan.
-- **Portuguese** — conversational
+- **Spanish**: native
+- **English**: C2 Proficient (EF SET). Before that, six years at Instituto Cambridge in San Juan.
+- **Portuguese**: conversational
 
 ## Certifications
 
@@ -128,18 +128,18 @@ I keep an archive of my UNSL coursework, exams, and study guides in a [public Dr
 
 ## Side projects
 
-**[Pollito's Opinion on Spring Boot Development](https://springboot.pollito.tech/)** — a hands-on guide to shipping Spring Boot services in Java, Kotlin, and Groovy, from Spring Initializr to CI/CD on a self-hosted VPS with Coolify, Docker, PostgreSQL, and full observability.
+**[Pollito's Opinion on Spring Boot Development](https://springboot.pollito.tech/)**: a hands-on guide to shipping Spring Boot services in Java, Kotlin, and Groovy, from Spring Initializr to CI/CD on a self-hosted VPS with Coolify, Docker, PostgreSQL, and full observability.
 
-**[pollito.dev](https://pollito.dev/)** — this blog. I write about software engineering, cloud infrastructure, and developer culture. Every post exists in English and Spanish.
+**[pollito.dev](https://pollito.dev/)**: this blog. I write about software engineering, cloud infrastructure, and developer culture. Every post exists in English and Spanish.
 
-**[nixos-dotfiles](https://github.com/franBec/nixos-dotfiles)** — my daily-driver NixOS setup as code: fully declarative, version-controlled, and reproducible, built with Nix flakes and Home Manager.
+**[nixos-dotfiles](https://github.com/franBec/nixos-dotfiles)**: my daily-driver NixOS setup as code: fully declarative, version-controlled, and reproducible, built with Nix flakes and Home Manager.
 
 A few more experiments:
 
-- **[lisboa-metro-depth](https://github.com/franBec/lisboa-metro-depth)** — mapping Lisbon metro station depth with a barometric logger and a 3D web viewer.
-- **[roundest_java](https://github.com/franBec/roundest_java)** — the "roundest Pokémon" API, built in Java, Kotlin, Groovy, and Next.js. I wrote about it in [I Built the Same App Thrice]({{< relref "blog/2025-02-12-i-built-the-same-app-thrice.md" >}}).
-- **[anime-poster-generator](https://github.com/franBec/anime-poster-generator-backend)** — a Spring Boot service that turns photos into minimalist anime posters, with a Next.js frontend.
-- **[flywalker](https://github.com/franBec/flywalker)** — a simulated fruit fly brain that walks Lisbon street imagery looking for pastel de nata. There is a [post about it]({{< relref "blog/2026-09-16-flywalker.md" >}}), and [fly-mcp](https://github.com/franBec/fly-mcp) exposes the brain as MCP tools.
+- **[lisboa-metro-depth](https://github.com/franBec/lisboa-metro-depth)**: mapping Lisbon metro station depth with a barometric logger and a 3D web viewer.
+- **[roundest_java](https://github.com/franBec/roundest_java)**: the "roundest Pokémon" API, built in Java, Kotlin, Groovy, and Next.js. I wrote about it in [I Built the Same App Thrice]({{< relref "blog/2025-02-12-i-built-the-same-app-thrice.md" >}}).
+- **[anime-poster-generator](https://github.com/franBec/anime-poster-generator-backend)**: a Spring Boot service that turns photos into minimalist anime posters, with a Next.js frontend.
+- **[flywalker](https://github.com/franBec/flywalker)**: a simulated fruit fly brain that walks Lisbon street imagery looking for pastel de nata. There is a [post about it]({{< relref "blog/2026-09-16-flywalker.md" >}}), and [fly-mcp](https://github.com/franBec/fly-mcp) exposes the brain as MCP tools.
 
 ## Off the clock
 

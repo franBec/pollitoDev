@@ -18,7 +18,7 @@ Posta, parece que colectivamente abrazamos la complejidad como si fuera una *fea
 
 En futuras publicaciones, definitivamente planeo compartir mi filosofía sobre cómo elegir las herramientas correctas, armar las cosas de manera eficiente y enfocarse en *shipping* (entregar valor), no solo en construir la arquitectura más compleja posible. Pero antes de llegar a eso, tenemos que hablar de la realidad desordenada.
 
-## La Perspectiva de un Desarrollador
+## La perspectiva de un desarrollador
 
 Soy desarrollador.
 
@@ -30,11 +30,11 @@ Sin embargo, hice mi tarea. Llevo las [certificaciones](https://www.credly.com/u
 
 Ahora que ya aclaramos que estuve bien metido en el barro metafórico, hablemos de los problemas específicos que hacen que los proyectos grandes se sientan tan caóticos.
 
-## Los Hechos que Definen Nuestro Pipeline Caótico
+## Los hechos que definen nuestro pipeline caótico
 
-Permítanme guiarlos a través de algunos hechos que definen el panorama actual del desarrollo de software. Algunos son problemas. Otros son simplemente la realidad, y tenemos que aceptarlos. Pero aceptar la realidad no significa que no podamos intentar mejorar.
+Permítanme guiarlos a través de algunos hechos que definen cómo se hace software hoy. Algunos son problemas. Otros son simplemente la realidad, y tenemos que aceptarlos. Pero aceptar la realidad no significa que no podamos intentar mejorar.
 
-### El Infierno del Onboarding es el Default
+### El infierno del onboarding es el default
 
 Seamos honestos: Cuando te sumás a un proyecto nuevo, ¿cuánto tiempo pasás hasta que subís tu primer código que aporte valor?
 
@@ -44,9 +44,9 @@ El primer mes de cualquier trabajo de desarrollador en un sistema grande no se t
 
 Pasás los días luchando con herramientas internas propietarias, peleando con conflictos de dependencias, clonando 30 microservicios distintos. Es un proceso frustrante, que te deja sin energía y que desmotiva a los nuevos.
 
-¿Y por qué? Porque el sistema está diseñado con tantas partes intrincadas que nadie puede replicar el entorno de producción fácilmente.
+¿Y por qué? Porque el sistema está diseñado con tantas partes que nadie puede replicar el entorno de producción fácilmente.
 
-### Sos un Maintainer, No un Builder (Y Está Bien)
+### Sos un maintainer, no un builder (y está bien)
 
 Esta sección es medio un copy-paste de este video de Shade of Code. Véanlo, es un gran canal.
 
@@ -72,7 +72,7 @@ Escribir código totalmente nuevo es divertido. Es creativo. Da satisfacción. �
 
 Que seas un *maintainer* no significa que estés estancado. Aún podés construir, solo que de maneras más silenciosas e inteligentes. Estás resolviendo problemas.
 
-### La Creatividad Humana se Mide con Story Points
+### La creatividad humana se mide con story points
 
 Cuando estaba estudiando para mi certificación Professional Scrum Master (PSM I) leí el [Manifesto for Agile Software Development](https://agilemanifesto.org/).
 
@@ -98,9 +98,9 @@ Que no se me malinterprete: la colaboración no es mala. La comunicación es imp
 
 ¿Y ese *story point* que pasaste veinte minutos defendiendo en la planificación? No importa. Nunca importó. Vamos a entregar tarde igual.
 
-### La Arquitectura por Defecto Tiene Demasiadas Piezas Móviles
+### La arquitectura por defecto tiene demasiadas piezas móviles
 
-Imaginemos que estamos armando un Sistema de Administración Municipal ([greenfield brownfield blufield](https://medium.com/@jayakishorebayadi1/greenfield-vs-brownfield-vs-bluefield-implementations-8ead800e2e08), no importa). Imaginemos funcionalidades que cubran todo, desde:
+Imaginemos que estamos armando un Sistema de Administración Municipal ([greenfield brownfield blufield](https://medium.com/@jayakishorebayadi1/greenfield-vs-brownfield-vs-bluefield-implementations-8ead800e2e08), no importa). Imaginemos que tiene que cubrir:
 
 - Registro y gestión de cuentas ciudadanas.
 - Solicitudes y renovaciones de permisos online (muchos formularios, *workflows* e integraciones).
@@ -112,10 +112,10 @@ Ahora, imaginemos que le *pitcheamos* este proyecto a una Big Tech o una consult
 
 La propuesta comenzaría con un diagrama precioso que muestra:
 
-!["The chaotic landscape of a 'modern' large software project](/uploads/2025-10-03-large-software-projects/Chart-2025-10-04-013903.png)
+![The chaos of a 'modern' large software project](/uploads/2025-10-03-large-software-projects/Chart-2025-10-04-013903.png)
 *El diagrama es tan complejo que hasta cuesta verlo. Si querés, abrilo en una pestaña nueva y hacé zoom.*
 
-- **Capa de Frontend**: Una aplicación web pública (probablemente [React](https://react.dev/) o [Angular](https://angular.dev/)) alojada en un [CDN](https://www.cloudflare.com/learning/cdn/what-is-a-cdn/).
+- **Capa de frontend**: Una aplicación web pública (probablemente [React](https://react.dev/) o [Angular](https://angular.dev/)) alojada en un [CDN](https://www.cloudflare.com/learning/cdn/what-is-a-cdn/).
 - **[API Gateway](https://www.freecodecamp.org/news/what-are-api-gateways/)**: Gestionando todas las solicitudes entrantes, limitación de tarifas, autenticación.
 - **[Microservicios](https://www.geeksforgeeks.org/system-design/microservices/)** (uy, acá vamos):
     - Servicio de Autenticación de Usuario.
@@ -129,11 +129,11 @@ La propuesta comenzaría con un diagrama precioso que muestra:
     - ... captan la idea.
     - Cada microservicio tendría su propio [repositorio](https://aws.amazon.com/what-is/repo/), su propio [pipeline de despliegue](https://www.geeksforgeeks.org/devops/what-is-ci-cd/), su propia documentación, y probablemente su propio equipo.
 - **[Message Queue](https://www.geeksforgeeks.org/system-design/message-queues-system-design/)**: [RabbitMQ](https://www.rabbitmq.com/) o [Kafka](https://kafka.apache.org/) para la comunicación entre servicios.
-- **Múltiples [Bases de Datos](https://www.geeksforgeeks.org/dbms/what-is-database/)**:
+- **Múltiples [bases de datos](https://www.geeksforgeeks.org/dbms/what-is-database/)**:
     - [PostgreSQL](https://www.postgresql.org/) para [datos relacionales](https://www.ibm.com/think/topics/relational-databases).
     - [Redis for caching](https://redis.io/solutions/caching/).
-- **Almacenamiento de Archivos**: [S3](https://aws.amazon.com/es/s3/) o equivalente para la subida de documentos.
-- **Integraciones de Terceros**:
+- **Almacenamiento de archivos**: [S3](https://aws.amazon.com/es/s3/) o equivalente para la subida de documentos.
+- **Integraciones de terceros**:
     - Pasarelas de pago ([Stripe](https://stripe.dev/), [PayPal](https://developer.paypal.com/home/), proveedores locales).
     - Servicio de correo electrónico ([SendGrid](https://sendgrid.com/en-us)).
     - Proveedor de SMS ([Twilio](https://www.twilio.com/en-us)).
@@ -153,7 +153,7 @@ Podrías pensar que esto es un "problema de *skill*" y que, como desarrollador, 
 
 Normalizamos la complejidad. La convertimos en el *default*. Y ahora nos sorprendemos cuando nadie entiende realmente cómo funciona todo junto.
 
-## ¿Y Ahora Qué Hacemos?
+## ¿Y ahora qué hacemos?
 
 Primero, déjenme decir esto: **No le eches la culpa a la empresa**. Esto pasa en todos lados. Las empresas no abrazan la complejidad solo por el gusto de ser complejas (o al menos, eso espero). Están tratando de construir cosas que escalen, que sean mantenibles, que se vean bien para los inversores y los stakeholders. Están lidiando con decisiones heredadas, presión del mercado y la eterna lucha entre hacer las cosas bien y hacerlas rápido.
 
@@ -165,10 +165,10 @@ Es importante que formes tu propia opinión sobre el desarrollo de software. Que
 
 No sos un mal desarrollador por querer soluciones más simples. No te estás quedando atrás por cuestionar si realmente necesitamos diecisiete microservicios. No estás equivocado por pensar que tal vez, solo tal vez, haya una mejor manera.
 
-En el próximo posteo, voy a dejar de quejarme y empezaré a compartir cuál sería mi enfoque: **La filosofía, las herramientas y la mentalidad para encarar proyectos de software grandes de una manera significativamente menos caótica**. ¿Será perfecto? Absolutamente no. ¿Todos van a estar de acuerdo? Definitivamente no. Pero al menos será honesto, y estará basado en experiencia real.
+En el próximo posteo, voy a dejar de quejarme y empezaré a compartir cuál sería mi enfoque: **La filosofía, las herramientas y la mentalidad para encarar proyectos de software grandes de una manera mucho menos caótica**. ¿Será perfecto? Absolutamente no. ¿Todos van a estar de acuerdo? Definitivamente no. Pero al menos será honesto, y estará basado en experiencia real.
 
 Hasta entonces, seguí entregando valor. Seguí cuestionando. Y recordá: si tu entorno de desarrollo tarda tres semanas en configurarse, no es tu culpa. Es un problema de diseño del sistema.
 
 (¿Estoy siendo muy duro? ¿No lo suficiente? Ni idea)
 
-**Próximo Post**: [Cómo abordar un proyecto de software grande](/es/blog/2025-10-09-large-software-projects)
+**Próximo post**: [Cómo abordar un proyecto de software grande](/es/blog/2025-10-09-large-software-projects)

@@ -8,7 +8,7 @@ thumbnail: /uploads/2024-02-17-balancing-code-and-life/DALL·E2024-02-1700.53.00
 ---
 
 
-## Inicio: Película “Life Changes Everything (2017)”
+## Inicio: película "Life Changes Everything (2017)"
 
 Esta actividad empezó como una tarea del querido coach Frank (agradable sujeto). En una de sus sesiones de coaching, miramos [Life Changes Everything (2017)](https://www.themoviedb.org/movie/472845-life-changes-everything), una película bastante olvidable, si soy sincero. Me recuerda a esas pelis de bajo presupuesto que verías en un viaje largo porque, al final, te salvan de pagar por el entretenimiento en el televisor a bordo.
 
@@ -20,9 +20,9 @@ Después de verla, nos pidieron escribir algo sobre la película. Así que, acá
 
 En la película, el novio de la protagonista se enfoca tanto en su carrera y aspiraciones futuras que deja de lado su vida personal.
 
-En el vertiginoso mundo del desarrollo web, las tecnologías evolucionan a una velocidad increíble. Como prueba de esto, [Luca Müller](https://github.com/cuvar) creó [days since last js framework](https://dayssincelastjsframework.com/), un sitio web que cuenta cuántos días han pasado desde el lanzamiento de un nuevo framework de JavaScript. Ahora estamos en un punto en el que es humanamente imposible conocer todas las herramientas que hacen funcionar Internet. Por suerte, soy desarrollador Java, así que me duermo un poco más tranquilo sabiendo que lo único de qué preocuparme es que ChatGPT me reemplace (es broma, eso no pasará todavía).
+El desarrollo web se mueve rápido. Como prueba, [Luca Müller](https://github.com/cuvar) creó [days since last js framework](https://dayssincelastjsframework.com/), un sitio web que cuenta cuántos días han pasado desde el lanzamiento de un nuevo framework de JavaScript. Ahora estamos en un punto en el que es humanamente imposible conocer todas las herramientas que hacen funcionar Internet. Por suerte, soy desarrollador Java, así que me duermo un poco más tranquilo sabiendo que lo único de qué preocuparme es que ChatGPT me reemplace (es broma, eso no pasará todavía).
 
-Todo esto generó la sensación de que hay que estar siempre un paso adelante de las últimas tendencias o arriesgarse a quedar obsoleto. Este ritmo crea un contexto en el que el miedo de quedarse atrás se vuelve un fuerte motivador, empujando a los desarrolladores a sumergirse de lleno en su trabajo, muchas veces a costa del tiempo personal y las relaciones.
+Sentís que tenés que estar al día con las últimas tendencias o quedás obsoleto. Ese miedo empuja a los desarrolladores a trabajar más de la cuenta, muchas veces a costa del tiempo personal y las relaciones.
 
 La naturaleza competitiva del mercado laboral solo amplifica esta presión. Veamos este ejemplo reciente:
 
@@ -33,9 +33,9 @@ La naturaleza competitiva del mercado laboral solo amplifica esta presión. Veam
 - El puesto de "Jr. Java Developer" es un trabajo común en el backend. Hubo 48 resultados con esa descripción en la última semana.
 - Ya se postularon 38 personas.
 
-Para muchos desarrolladores, destacar en un mar de personas talentosas se siente como una lucha diaria por mantenerse relevante. El deseo de brillar, de ser ese pez luminoso en un océano inmenso, empuja a muchos a adoptar un estilo de vida workaholic, donde cada hora extra de programación, cada proyecto adicional, se siente como un paso necesario hacia el reconocimiento y la seguridad profesional.
+Con 38 postulantes en 4 días, destacar se siente como una lucha diaria. Eso empuja a muchos a adoptar un estilo de vida workaholic, donde cada hora extra de programación y cada proyecto personal se siente como un paso necesario hacia el reconocimiento y la seguridad profesional.
 
-Este ambiente, si bien es un terreno fértil para la innovación y el desarrollo de habilidades, también puede llevar a una vida en la que el trabajo eclipsa todo lo demás. El afán por mantenerse al día y destacar puede traducirse en largas horas frente a la pantalla, con la mente siempre concentrada en resolver el próximo problema, incluso después de que termina la jornada laboral. Justo hoy, mientras esperaba que el agua hirviera, con unas 3 horas para arrancar mi día de laburo, se me ocurrió la solución a un problema que tuve ayer. La inspiración aparece cuando menos te la esperás.
+Este ambiente puede llevar a una vida en la que el trabajo eclipsa todo lo demás. El afán por mantenerse al día y destacar puede traducirse en largas horas frente a la pantalla, con la mente siempre concentrada en resolver el próximo problema, incluso después de que termina la jornada laboral. Justo hoy, mientras esperaba que el agua hirviera, con unas 3 horas para arrancar mi día de laburo, se me ocurrió la solución a un problema que tuve ayer. La inspiración aparece cuando menos te la esperás.
 
 ## Es un maratón, no una carrera. Tomate el descanso
 
@@ -43,7 +43,7 @@ Mientras buscaba inspiración para este blog, me topé con [este post en Reddit]
 
 > Es un maratón, no una carrera. Tomate el descanso.
 
-Aunque la presión de mantenerse relevante y competitivo en el desarrollo web es crucial, es igual de importante reconocer el valor del equilibrio.
+La presión por mantenerse relevante es real. El equilibrio importa igual.
 
 No soy un experto en "equilibrio", en realidad soy culpable de todo lo mencionado anteriormente. Pero bueno, acá van algunas cosas que podrías hacer para lograr ese punto ideal de manejar una carrera motivadora y plena, sin que se te descuiden otros aspectos de la vida.
 

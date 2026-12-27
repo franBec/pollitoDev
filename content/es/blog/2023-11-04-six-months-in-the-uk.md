@@ -22,7 +22,7 @@ Waffles en un típico día nublado de Londres. Visité Londres un par de veces d
 Albert Bridge de noche. Foto tomada en el autobús National Express 444 London–Gloucester.  
 ![IMG_20230506_210507](/uploads/2023-11-04-six-months-in-the-uk/IMG_20230506_210507.jpg)
 
-## Gloucester, England
+## Gloucester, Inglaterra
 
 Parque de Gloucester.  
 ![IMG_20230507_182343](/uploads/2023-11-04-six-months-in-the-uk/IMG_20230507_182343.jpg)

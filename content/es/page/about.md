@@ -104,11 +104,11 @@ A principios de 2027 me vuelvo a Argentina. San Juan, donde está mi mamá, es e
 
 ## Formación
 
-**Universidad Nacional de San Luis** — 2018 a 2021
+**Universidad Nacional de San Luis**: 2018 a 2021
 
 Ingeniería en Informática. Cursada completa, título sin terminar. Promedio 7.58/10. Dejé cuando conseguí trabajo full time en runaID.
 
-**Colegio Central Universitario "Mariano Moreno" (UNSJ)** — 2011 a 2017
+**Colegio Central Universitario "Mariano Moreno" (UNSJ)**: 2011 a 2017
 
 Bachiller en Ciencias Naturales. Un título de secundaria, no universitario, aunque suene elegante.
 
@@ -118,9 +118,9 @@ Tengo un archivo de trabajos prácticos, exámenes y guías de estudio de la UNS
 
 ## Idiomas
 
-- **Español** — nativo
-- **Inglés** — C2 Proficient (EF SET). Antes de eso, seis años en el Instituto Cambridge de San Juan.
-- **Portugués** — conversacional
+- **Español**: nativo
+- **Inglés**: C2 Proficient (EF SET). Antes de eso, seis años en el Instituto Cambridge de San Juan.
+- **Portugués**: conversacional
 
 ## Certificaciones
 
@@ -128,18 +128,18 @@ Tengo un archivo de trabajos prácticos, exámenes y guías de estudio de la UNS
 
 ## Proyectos personales
 
-**[Pollito's Opinion on Spring Boot Development](https://springboot.pollito.tech/)** — una guía práctica para construir y poner en producción servicios Spring Boot en Java, Kotlin y Groovy, desde Spring Initializr hasta CI/CD en un VPS propio con Coolify, Docker, PostgreSQL y observabilidad completa.
+**[Pollito's Opinion on Spring Boot Development](https://springboot.pollito.tech/)**: una guía práctica para construir y poner en producción servicios Spring Boot en Java, Kotlin y Groovy, desde Spring Initializr hasta CI/CD en un VPS propio con Coolify, Docker, PostgreSQL y observabilidad completa.
 
-**[pollito.dev](https://pollito.dev/)** — este blog. Escribo sobre ingeniería de software, infraestructura cloud y cultura de desarrollo. Cada entrada existe en inglés y español.
+**[pollito.dev](https://pollito.dev/)**: este blog. Escribo sobre ingeniería de software, infraestructura cloud y cultura de desarrollo. Cada entrada existe en inglés y español.
 
-**[nixos-dotfiles](https://github.com/franBec/nixos-dotfiles)** — mi configuración de NixOS de uso diario como código: completamente declarativa, versionada y reproducible, con Nix flakes y Home Manager.
+**[nixos-dotfiles](https://github.com/franBec/nixos-dotfiles)**: mi configuración de NixOS de uso diario como código: completamente declarativa, versionada y reproducible, con Nix flakes y Home Manager.
 
 Algunos experimentos más:
 
-- **[lisboa-metro-depth](https://github.com/franBec/lisboa-metro-depth)** — mapeo de la profundidad de las estaciones de metro de Lisboa con un registrador barométrico y un visor 3D web.
-- **[roundest_java](https://github.com/franBec/roundest_java)** — la API del "Pokémon más redondo", hecha en Java, Kotlin, Groovy y Next.js. Lo conté en [I Built the Same App Thrice]({{< relref "blog/2025-02-12-i-built-the-same-app-thrice.md" >}}).
-- **[anime-poster-generator](https://github.com/franBec/anime-poster-generator-backend)** — un servicio Spring Boot que convierte fotos en pósters minimalistas de anime, con frontend en Next.js.
-- **[flywalker](https://github.com/franBec/flywalker)** — un cerebro simulado de mosca de la fruta que camina por imágenes de calles de Lisboa buscando pastel de nata. Hay un [post sobre eso]({{< relref "blog/2026-09-16-flywalker.md" >}}), y [fly-mcp](https://github.com/franBec/fly-mcp) expone el cerebro como herramientas MCP.
+- **[lisboa-metro-depth](https://github.com/franBec/lisboa-metro-depth)**: mapeo de la profundidad de las estaciones de metro de Lisboa con un registrador barométrico y un visor 3D web.
+- **[roundest_java](https://github.com/franBec/roundest_java)**: la API del "Pokémon más redondo", hecha en Java, Kotlin, Groovy y Next.js. Lo conté en [I Built the Same App Thrice]({{< relref "blog/2025-02-12-i-built-the-same-app-thrice.md" >}}).
+- **[anime-poster-generator](https://github.com/franBec/anime-poster-generator-backend)**: un servicio Spring Boot que convierte fotos en pósters minimalistas de anime, con frontend en Next.js.
+- **[flywalker](https://github.com/franBec/flywalker)**: un cerebro simulado de mosca de la fruta que camina por imágenes de calles de Lisboa buscando pastel de nata. Hay un [post sobre eso]({{< relref "blog/2026-09-16-flywalker.md" >}}), y [fly-mcp](https://github.com/franBec/fly-mcp) expone el cerebro como herramientas MCP.
 
 ## Fuera del trabajo
 

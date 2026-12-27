@@ -22,7 +22,7 @@ You can check the code in the following repos (in all of them, stick to the bran
 - [naming-server](https://github.com/franBec/spring-cloud-v2-naming-server/tree/feature/docker-compose)
 - [docker-compose](https://github.com/franBec/spring-cloud-v2-docker-compose)
 
-## What&rsquo;s an API-Gateway?
+## What's an API-Gateway?
 
 Let's analyze this diagram:
 
@@ -36,22 +36,20 @@ We have:
 
 So far so good. So... **what's that thing "api-gateway"?**
 
-An API Gateway is the front door to your application, ensuring that every request is directed to the correct destination. This gateway serves several critical functions and can be leveraged in various use cases:
+An API Gateway is the front door to your application. Every request goes through it, and it routes each one to the right service. It handles:
 
 - **Routing:** The gateway directs incoming API requests to the appropriate microservice, enabling a client-side application to make requests using a single endpoint rather than having to manage URLs for each service.
-- **Load balancing:** It distributes incoming requests evenly across instances of a microservice, enhancing the system's scalability and reliability.
-- **Authentication and authorization:** The gateway can authenticate incoming requests, ensuring they are from a valid source, and optionally enforce access controls, deciding which services a valid request may or may not access.
+- **Load balancing:** It distributes incoming requests evenly across instances of a microservice, so you can add instances without touching the client.
+- **Authentication and authorization:** The gateway can authenticate incoming requests and optionally enforce access controls, deciding which services each request may access.
 - **Rate limiting:** To prevent any single service from being overwhelmed, the gateway can throttle the number of requests to a service over a period.
 - **Cross-cutting concerns:** It can handle other concerns such as logging, monitoring, and security across all services without requiring duplication of effort in each microservice.
 - **Aggregation:** The gateway can aggregate results from multiple microservices and return a consolidated response to the client, reducing the number of round trips between the client and server.
 
 Use Cases:
 
-- **E-Commerce applications:** In an e-commerce system, the gateway can route product search requests to the product service, cart management to the cart service, and order processing to the order service, providing a seamless shopping experience.
+- **E-Commerce applications:** In an e-commerce system, the gateway can route product search requests to the product service, cart management to the cart service, and order processing to the order service.
 - **IoT applications:** For Internet of Things (IoT) platforms, the gateway can manage requests from millions of devices, routing them to the appropriate services for data processing, device management, and analytics.
-- **Mobile applications:** Mobile backends can leverage API Gateways to simplify client-side communication, handle different back-end versions, and aggregate data from multiple sources.
-
-By acting as the central point for managing and directing traffic, a gateway microservice enhances the maintainability, scalability, and security of cloud-based applications.
+- **Mobile applications:** Mobile backends can use API Gateways to simplify client-side communication, handle different back-end versions, and aggregate data from multiple sources.
 
 ## Example
 
@@ -104,9 +102,9 @@ When a request arrives at the API Gateway, the following steps occur:
 4. The gateway applies any configured load balancing strategy to select an instance if multiple is available.
 5. The request is forwarded to the chosen microservice instance for handling.
 
-This combination of Spring Cloud Gateway and Eureka Client enables dynamic routing based on service discovery, making the system more resilient and scalable.
+This combination of Spring Cloud Gateway and Eureka Client enables dynamic routing based on service discovery.
 
-The API Gateway doesn't need to be statically configured with the locations of microservices. Instead, it dynamically resolves them, accommodating real-time changes in the microservices landscape, such as scaling events or services going down for maintenance.
+The API Gateway doesn't need to be statically configured with the locations of microservices. Instead, it resolves them at request time and picks up changes like scaling events or services going down for maintenance.
 
 ## Naming-Server
 
@@ -224,7 +222,7 @@ management:
       probability: 1.0
 ```
 
-## Let&rsquo;s get this thing working
+## Let's get this thing working
 
 Use the [docker-compose](https://github.com/franBec/spring-cloud-v2-docker-compose) file to get everything started. I won't go into details on how docker compose works. This is a Spring Cloud blog, not a docker one.
 

@@ -39,7 +39,7 @@ thumbnail: /uploads/2024-11-25-lets-talk-java-data-persistence-in-spring/ryou_ya
 
 ## Spring Boot con JPA
 
-La dependencia `spring-boot-starter-data-jpa` hace mucho del trabajo pesado por vos, pero hay algunas cositas que vas a tener que considerar para que tu proyecto Spring Boot con JPA y Hibernate funcione sin problemas.
+La dependencia `spring-boot-starter-data-jpa` hace mucho del trabajo pesado por vos, pero hay algunas cositas que vas a tener que considerar para que tu proyecto Spring Boot con JPA y Hibernate funcione.
 
 1. **Dependencia a la base de datos**: Necesitás un driver de base de datos (H2, MySQL, PostgreSQL, etc.). Spring Boot detecta automáticamente el driver y configura Hibernate con el dialecto apropiado según la base de datos.
 2. Vas a tener que **configurar la conexión a la base de datos** y algunas propiedades de JPA en `application.properties` (o `application.yml`).

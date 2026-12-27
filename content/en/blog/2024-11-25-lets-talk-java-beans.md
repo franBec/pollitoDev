@@ -24,7 +24,7 @@ To break it down:
 - **Defined in the context**
   - Beans are defined in the Spring configuration, either via:
     - Annotations (e.g., `@Component`, `@Service`, `@Repository`, `@Configuration`).
-    - XML configuration (if you’re nostalgic for the early 2000s).
+    - XML configuration (if you're nostalgic for the early 2000s).
     - Java-based configuration (`@Bean` methods in `@Configuration` classes).
 - **Singleton by default**
   - By default, a Spring bean is a singleton (one instance per container). This can be customized with scopes like `@Scope("prototype")`.
@@ -35,7 +35,7 @@ To break it down:
 
 ### Example
 
-Here’s a simple bean:
+Here's a simple bean:
 
 ```java
 @Component
@@ -63,7 +63,7 @@ public class CoffeeShop {
 }
 ```
 
-Spring’s container detects the @Component and @Service annotations, creates beans for these classes, and wires them up.
+Spring's container detects the @Component and @Service annotations, creates beans for these classes, and wires them up.
 
 ## Dependency injection to wire beans together
 
@@ -76,7 +76,7 @@ This is the best video out there explaining the topic:
 
 In Spring, DI is used to wire beans together, making applications loosely coupled and easier to test and maintain.
 
-### Injection Methods
+### Injection methods
 
 1. **Field injection:** Use `@Autowired` directly on a field.
 
@@ -115,7 +115,7 @@ In Spring, DI is used to wire beans together, making applications loosely couple
 - Makes testing easier by allowing mock dependencies to be injected.
 - Centralizes object management in the Spring container.
 
-Constructor injection is typically preferred because it ensures dependencies are immutable and mandatory for the object’s operation.
+Constructor injection is typically preferred because it ensures dependencies are immutable and mandatory for the object's operation.
 
 ## Why singleton by default?
 
@@ -154,7 +154,7 @@ The singleton model isn't always appropriate. Here are some situations where cha
     ```
 
 - **Prototype scope for per-instance behavior**
-  - If you need a new instance of a bean every time it’s requested, use `@Scope("prototype")`.
+  - If you need a new instance of a bean every time it's requested, use `@Scope("prototype")`.
   - This is common for objects that are stateful or short-lived (e.g., a utility object holding a temporary state).
   - Each injection or retrieval from the container creates a new instance.
 
@@ -172,10 +172,10 @@ The singleton model isn't always appropriate. Here are some situations where cha
 
 ### When to stick to singletons?
 
-- **Stateless Services:** Most service classes, like those annotated with `@Service` or `@Repository`, are stateless and should remain singletons.
-- **Configuration or Utility Classes:** Classes that act as configuration holders or provide utility methods (e.g., caching, logging) benefit from the singleton scope.
+- **Stateless services:** Most service classes, like those annotated with `@Service` or `@Repository`, are stateless and should remain singletons.
+- **Configuration or utility classes:** Classes that act as configuration holders or provide utility methods (e.g., caching, logging) benefit from the singleton scope.
 
-Spring defaults to singleton because it fits the most common use case: stateless, shared services. You should change the scope when state or lifespan becomes critical to the bean’s function (e.g., per-request/session behavior, task-specific data).
+Spring defaults to singleton because it fits the most common use case: stateless, shared services. You should change the scope when state or lifespan becomes critical to the bean's function (e.g., per-request/session behavior, task-specific data).
 
 If you find yourself asking whether you need a non-singleton, always ask:
 

@@ -24,7 +24,7 @@ Los siguientes pensamientos están hechos desde mi rol como desarrollador Backen
 
    Arranquemos con lo más simple. Estoy 99% seguro de que todos los otros desarrolladores con los que laburo día a día son de Ecuador. Y parece que ya se conocen de distintos encuentros anteriores. Yo, en cambio, soy argentino.
 
-   Hay momentos en los que digo algo demasiado “argentino” y tengo que explicar lo que quise decir, o empiezan a hablar de la cotidianidad ecuatoriana, y no agarro toda la conversa.
+   Hay momentos en los que digo algo demasiado "argentino" y tengo que explicar lo que quise decir, o empiezan a hablar de la cotidianidad ecuatoriana, y no agarro toda la conversa.
 
    Esto no es un gran problema; me parece una diferencia interesante. El otro día dije el dicho argentino "Nunca hubo plata y miedo" y a ellos les pareció interesante.
 

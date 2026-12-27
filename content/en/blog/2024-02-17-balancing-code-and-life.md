@@ -8,7 +8,7 @@ thumbnail: /uploads/2024-02-17-balancing-code-and-life/DALL·E2024-02-1700.53.00
 ---
 
 
-## Kick off: Movie &ldquo;Life Changes Everything (2017)&rdquo;
+## Kick off: movie "Life Changes Everything (2017)"
 
 This activity started as a task from dear coach Frank (such a nice guy). On one of his coaching sessions we watched [Life Changes Everything (2017)](https://www.themoviedb.org/movie/472845-life-changes-everything), a very forgettable movie if I have to be honest. It reminds me of a lot of those low-budget movies you'd watch on a long trip because it was free on the on-demand plane TV thingy.
 
@@ -20,9 +20,9 @@ After the watch-along, we were told to write something about the movie. So, here
 
 In the movie, the main character's boyfriend is focused on his career and future aspirations to the point of neglecting his personal life.
 
-In the fast-paced realm of web development, technologies evolve at lightning speed. As proof of this statement, [Luca Müller](https://github.com/cuvar) created [days since last js framework](https://dayssincelastjsframework.com/), a website that counts how many days had passed since a new JavaScript framework released. Now we are at a point where it is humanly impossible to know every tool that makes the internet work. Lucky me I'm a Java developer, I can go to sleep a little bit better at night knowing that I only have to worry about ChatGPT replacing me (jk, won't happen yet).
+Web development moves fast. As proof, [Luca Müller](https://github.com/cuvar) created [days since last js framework](https://dayssincelastjsframework.com/), a website that counts how many days had passed since a new JavaScript framework released. Now we are at a point where it is humanly impossible to know every tool that makes the internet work. Lucky me I'm a Java developer, I can go to sleep a little bit better at night knowing that I only have to worry about ChatGPT replacing me (jk, won't happen yet).
 
-All this created a deep sense that one must constantly stay ahead of the latest trends or risk obsolescence. This pace sets a backdrop where the fear of falling behind becomes a powerful motivator, driving developers to immerse themselves deeply in their work, often at the expense of personal time and relationships.
+You feel you have to keep up with the latest trends or become obsolete. That fear pushes developers to work more than they should, often at the expense of personal time and relationships.
 
 The competitive nature of the job market only amplifies this pressure. Let's look at this fresh example:
 
@@ -33,19 +33,19 @@ The competitive nature of the job market only amplifies this pressure. Let's loo
 - The role of "Jr. Java Developer" is a common backend job. There are 48 matches with that description in the last week.
 - Already 38 postulants applied.
 
-For many developers, standing out in a sea of talented individuals feels like a daily battle for relevance. The desire to shine, to be that bright fish in a vast ocean, pushes many to adopt a workaholic lifestyle, where every extra hour of coding, every additional project, feels like a necessary step on the path to professional recognition and security.
+With 38 applicants in 4 days, standing out feels like a daily battle. It pushes many to adopt a workaholic lifestyle, where every extra hour of coding and every side project feels like a necessary step toward professional recognition and security.
 
-This environment, while fertile ground for innovation and skill development, can also lead to a life where work overshadows everything else. The drive to keep up and stand out can lead to long hours spent in front of a screen, with the mind constantly engaged in solving the next problem, even when the workday ends. Just today, while waiting for the water to boil, with around 3 hours left to start my workday, a solution to a problem I had yesterday at work came through my head. Inspiration appears when you least expect it.
+This environment can lead to a life where work overshadows everything else. The drive to keep up and stand out can lead to long hours spent in front of a screen, with the mind constantly engaged in solving the next problem, even when the workday ends. Just today, while waiting for the water to boil, with around 3 hours left to start my workday, a solution to a problem I had yesterday at work came through my head. Inspiration appears when you least expect it.
 
-This blurring of lines between professional dedication and personal life can make it challenging to maintain meaningful connections outside of work and to remember that there's a world beyond the code.
+When that line blurs, it gets harder to maintain connections outside of work and to remember there's a world beyond the code.
 
-## It&rsquo;s a marathon, not a race. Take the break
+## It's a marathon, not a race. Take the break
 
 While looking for inspiration for this blog, I came across [this reddit post](https://www.reddit.com/r/csMajors/comments/txq66w/is_it_ok_to_take_a_2_3_week_break_from_programming/). One of the comments said:
 
 > It's a marathon, not a race. Take the break.
 
-Even though the pressure of staying relevant and competitive in web development is crucial, it's equally important to recognize the value of balance.
+The pressure to stay relevant is real. Balance matters just as much.
 
 I'm not an expert in "balance", I'm actually guilty of everything stated here before. But anyway, here are some things you could do to achieve that sweet spot of coping with a motivating and fulfilling career, while preventing overshadowing other life aspects.
 

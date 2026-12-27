@@ -37,13 +37,13 @@ I added a twist:
     - Yes, I can do frontend.
     - I'm a [Next.js](https://nextjs.org/) and [Tailwind](https://tailwindcss.com/) fanboy.
     - I think [react-query](https://tanstack.com/query/latest/docs/framework/react/overview) is the best package ever created (honorable mention [swr](https://swr.vercel.app/)).
-    - I watch all [Theo&rsquo;s videos](https://www.youtube.com/@t3dotgg).
+    - I watch all [Theo's videos](https://www.youtube.com/@t3dotgg).
     - I like to make fun of [JQuery](https://jquery.com/) even though [half of the internet is made with it](https://www.reddit.com/r/webdev/comments/r7nz99/jquery_is_still_used_on_80_of_websites/)... (flashbacks of JQuery + Bootstrap Argentinian government web pages still haunt me in my sleep).
 ![jquery.jpg](/uploads/2025-02-12-i-built-the-same-app-thrice/jquery.jpg)
 
 Here's the [code for the Next.js frontend](https://github.com/franBec/roundest_nextjs).
 
-## Quick Metrics
+## Quick metrics
 
 This blog is mostly a comparison of backends. Spoiler alert, in terms of performance in this small sample project, they are the same.
 
@@ -112,7 +112,7 @@ On idle they have acceptable CPU and memory usage. All of them present:
 - CPU% = 0,2
 - MEM = 270M
 
-## There&rsquo;s no the good, the bad, and the ugly
+## There's no the good, the bad, and the ugly
 
 All three options are totally valid for a serious big project, and they would fall into "The Good".
 
@@ -128,7 +128,7 @@ Fun fact, `public static void String main args` [is no longer needed since Java 
 
 In one word, Java is **reliable**:
 
-- There’s a certain comfort in knowing that you’re backed by a vast community and a wealth of documentation and best practices.
+- There's a certain comfort in knowing that you're backed by a vast community and a wealth of documentation and best practices.
 - It would be strange that you get an error that nobody else had before.
 
 Everything just worked, probably because Java is what I've been doing for 8 hours a day, 5 days a week, for more than 2 years by now.
@@ -139,7 +139,7 @@ Java is not glamorous but comfortable.
 
 ## The first love: Groovy
 
-My journey with Groovy began back in 2021. I remember in the job interview I was only asked two things:
+I started with Groovy back in 2021. I remember in the job interview I was only asked two things:
 
 - Do you know Java?
 - Do you know SQL?
@@ -209,7 +209,7 @@ Not because it's objectively superior, but because maintaining code should feel 
 
 ![skill-issue-skill-3427506110.gif](/uploads/2025-02-12-i-built-the-same-app-thrice/skill-issue-skill-3427506110.gif)
 
-### OpenAPI Generator didn&rsquo;t work out of the box
+### OpenAPI Generator didn't work out of the box
 
 I'm a big fan of OpenAPI Generator, and I don't ever want to write a DTO ever again. Using the [OpenAPI Generator Gradle Plugin](https://github.com/OpenAPITools/openapi-generator/tree/master/modules/openapi-generator-gradle-plugin) was basic in Java and Groovy, but in Kotlin I had two issues:
 
@@ -228,7 +228,7 @@ The problem arrived when it was unable to mock `java.time.Instant` and `java.tim
 
 - MockK simply couldn't, or at least I was not able to find a way to do it.
 - I had to introduce an interface just to abstract away the `java.time` functionality.
-  - While this extra layer made the tests pass, it also added complexity that I hadn’t expected and somewhat muddied the clarity of the design.
+  - While this extra layer made the tests pass, it also added complexity that I hadn't expected and somewhat muddied the clarity of the design.
 
 If you are curious what MockK looks like, here's a test on the find Pokémon by id functionality:
 
@@ -244,7 +244,7 @@ fun `when findById then return Pokemon`() {
 
 ### It was not bad
 
-But it was the little things that didn't convince me. Maybe my expectations for Kotlin were a bit too high, or perhaps I simply took a few wrong turns along the way. Despite these frustrations, I’m not closing the door on Kotlin entirely.
+But it was the little things that didn't convince me. Maybe my expectations for Kotlin were a bit too high, or perhaps I simply took a few wrong turns along the way. Despite these frustrations, I'm not closing the door on Kotlin entirely.
 
 ## Conclusion
 

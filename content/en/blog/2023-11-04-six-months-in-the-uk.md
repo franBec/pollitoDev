@@ -257,7 +257,7 @@ Bus stop on the A4109 Road.
 Couldn't check Aberdulais falls.
 ![IMG_20231004_100352](/uploads/2023-11-04-six-months-in-the-uk/IMG_20231004_100352.jpg)
 
-## Pen Y Fan, the highest point in Wales
+## Pen y Fan, the highest point in Wales
 
 Yep, I went up the highest point in Wales. It is not a challenging climb, it is more of a really long walk.
 
@@ -286,7 +286,7 @@ Food truck at the end of the walk down trail.
 And here's the end of all, Neath train station, waiting for the train to London.
 ![IMG_20231014_080333](/uploads/2023-11-04-six-months-in-the-uk/IMG_20231014_080333.jpg)
 
-## And Now What?
+## And now what?
 
 Não sei, mas vou precisar de algumas aulas de português.
 ![IMG_20231018_075803](/uploads/2023-11-04-six-months-in-the-uk/IMG_20231018_075803.jpg)

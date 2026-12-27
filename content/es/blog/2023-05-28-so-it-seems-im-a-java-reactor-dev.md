@@ -47,7 +47,7 @@ Entonces, me decidí y me puse una meta de vida:
 
 Y hice lo que cualquier desarrollador joven y algo ingenuo hace mejor: empecé a postular a laburos en LinkedIn.
 
-## Devsu: Una empresa americana de IT Staff Augmentation
+## Devsu: una empresa americana de IT staff augmentation
 
 Mi bandeja de entrada estaba llena de rechazos a las postulaciones, porque siendo latino, sin visa ni ciudadanía en algún país del primer mundo, la mayoría de RRHH no estaban muy interesados en darme una chance. Se entiende.
 
