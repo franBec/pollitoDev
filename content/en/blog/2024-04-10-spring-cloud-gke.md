@@ -31,7 +31,7 @@ When writing this blog, I decided to go to sleep and continue the following day,
 - You can see on April 4th I spent almost a whole £1. On that day, I left a cluster with four microservices running for about 5 hours.
 - On April 8th I did the same but with Cloud Run, another Google Cloud computing solution that deals with docker images but is less ops-oriented. Because the spending is pay-per-use, you can see it is much more affordable. Will probably do a Cloud Run blog next.
 
-## Create a GKE Cluster
+## Create a GKE cluster
 
 I asume you have everything in your Google Console ready to go. If not, Google is your best friend here.
 
@@ -98,7 +98,7 @@ microservice-b-6f6c5944b4-tgcvb   1/1     Running   0          17m
 naming-server-f4795fd84-q9l8x     1/1     Running   0          14m
 ```
 
-## Let&rsquo;s Test It
+## Let's test it
 
 To get the url, run:
 

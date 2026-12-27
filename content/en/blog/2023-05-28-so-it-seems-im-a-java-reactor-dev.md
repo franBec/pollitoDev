@@ -32,7 +32,7 @@ _↓ A Yacaré QR code used as an available pay method in a Misiones supermarket
 _↓ Santa Fe port at night_
 ![santaFePort](/uploads/2023-05-28-so-it-seems-im-a-java-reactor-dev/santaFePort.jpg)
 
-## Mental Health
+## Mental health
 
 One day I started therapy. I can't recommend enough to anyone who has the chance to give it a go and look after your mental health, is nice.
 

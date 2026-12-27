@@ -10,15 +10,15 @@ thumbnail: /uploads/2025-10-09-large-software-projects/thumbnail.png
 This post is part of my [Programming talk blog series](/en/categories/programming-talk/).
 
 
-In the [previous post](/en/blog/2025-10-03-large-software-projects), we established the grim reality: the default setting for large-scale software development is complexity. We’ve collectively normalized architectures that are designed to impress consultants rather than to be maintained by humans. We pay the "complexity tax" daily through slow onboarding, painful debugging, and endless coordination meetings.
+In the [previous post](/en/blog/2025-10-03-large-software-projects), we established the grim reality: the default setting for large-scale software development is complexity. We've collectively normalized architectures that are designed to impress consultants rather than to be maintained by humans. We pay the "complexity tax" daily through slow onboarding, painful debugging, and endless coordination meetings.
 
 But what if the opposite is true? What if the single most sophisticated design choice you can make is to choose simplicity?
 
-The philosophy outlined here is not revolutionary. It’s a return to first principles. It’s about building things that last by making them easy to understand, easy to change, and easy to deploy.
+The philosophy outlined here is not revolutionary. It's a return to first principles. It's about building things that last by making them easy to understand, easy to change, and easy to deploy.
 
 Before we pick a single tool, let me share my approach to building large software projects.
 
-##  My mindset for software projects
+## My mindset for software projects
 
 ### Good code has two requirements
 
@@ -32,7 +32,7 @@ That's it. I don't care if it uses the latest framework or follows every [SOLID 
 Just because you *can* split your application into 47 microservices doesn't mean you *should*.
 
 - You probably don't need a microservices approach (seriously, you probably don't).
-- Don't over-engineer—at least not without a really good reason.
+- Don't over-engineer, at least not without a really good reason.
 - That fancy new technology stack? It's cool, but does it solve an actual problem you have, or does it just look good on your LinkedIn?
 
 **The hidden costs of over-engineering:**
@@ -48,7 +48,7 @@ Just because you *can* split your application into 47 microservices doesn't mean
 
 Think of architecture decisions like seasoning food. A little bit enhances the dish; too much ruins it. The goal is a tasty meal, not to use every spice in your cabinet.
 
-### Fragmented Codebases Lead to High Developer Frustration
+### Fragmented codebases lead to high developer frustration
 
 Imagine playing a game of telephone in a crowded, noisy room. That's what a hyper-fragmented system can feel like. You're never 100% sure if your changes in "Service A" will unintentionally ripple through "Service B" on the other side of the organization, even if they shouldn't have anything in common.
 
@@ -64,7 +64,7 @@ Most of the time, if that code lived in a monolith, the change would've literall
 
 ![use a monolith](/uploads/2025-10-09-large-software-projects/a8migg.jpg)
 
-### You Don&rsquo;t Need to Be an Expert to Make Great Software
+### You don't need to be an expert to make great software
 
 As [Rui Torres](https://en.wikipedia.org/wiki/Rui_Torres) said:
 
@@ -74,11 +74,11 @@ As [Rui Torres](https://en.wikipedia.org/wiki/Rui_Torres) said:
 
 The same applies to software.
 
-Most of the software you touch every day wasn’t built by people who know every language, framework, and cloud provider. It was built by people who knew how to pick a tool they understood (or could learn quickly), make tradeoffs, and ship.
+Most of the software you touch every day wasn't built by people who know every language, framework, and cloud provider. It was built by people who knew how to pick a tool they understood (or could learn quickly), make tradeoffs, and ship.
 
 The true mastery isn't in knowing every single detail, but understanding how to effectively use and combine abstractions to solve real-world problems. Focus on building and learning; the "expert" label will follow, not precede, your accomplishments.
 
-### Project Size ≠ Team Size
+### Project size ≠ team size
 
 As [Frederick P. Brooks, Jr](https://en.wikipedia.org/wiki/Fred_Brooks) said:
 
@@ -95,7 +95,7 @@ Some of my favorite examples of huge projects with small teams:
 | Project                                                                                                                                                                 | Team Size                                                                                                                                                                               | Impact                                    |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
 | **[Telegram](https://telegram.org/)**                                                                                                                                   | [~30 employees](https://economictimes.indiatimes.com/news/new-updates/30-billion-telegram-has-only-30-employees-no-hr-harsh-goenka-shares-pavel-durovs-video/articleshow/112839523.cms) | Hundreds of millions of users             |
-| **[Yacaré (now Fiserv)](https://www.lanacion.com.ar/economia/una-compania-internacional-compro-yacare-la-primera-empresa-argentina-en-implementar-el-qr-nid05012023/)** | ~15 employees, I was there :D                                                                                                                                                           | Argentina’s first QR-based payment system |
+| **[Yacaré (now Fiserv)](https://www.lanacion.com.ar/economia/una-compania-internacional-compro-yacare-la-primera-empresa-argentina-en-implementar-el-qr-nid05012023/)** | ~15 employees, I was there :D                                                                                                                                                           | Argentina's first QR-based payment system |
 | **[Hollow Knight](https://www.hollowknight.com/)**                                                                                                                      | [3 people](https://cyberpost.co/was-hollow-knight-made-by-3-people/)                                                                                                                    | Universally acclaimed video game          |
 | **[Roller Coaster Tycoon](https://atari.com/pages/rollercoaster-tycoon)**                                                                                               | [1 person (Chris Sawyer)](https://youtu.be/ESGHKtrlMzs?si=Rbkg-2lWdXgalYG_)                                                                                                             | Legendary simulation game                 |
 | **[Stardew Valley](https://www.stardewvalley.net/)**                                                                                                                    | [1 person (ConcernedApe)](https://youtu.be/4-k6j9g5Hzk?si=VYp3ZzhGl5bLowsJ)                                                                                                             | 20+ million copies sold                   |
@@ -103,11 +103,11 @@ Some of my favorite examples of huge projects with small teams:
 
 Small, focused teams can build incredible things when they're not spending half their time in coordination meetings.
 
-### Sometimes Rewriting Is Worth It
+### Sometimes rewriting is worth it
 
 If you spend more time trying to understand what the code is doing than actually building new features, if the tech stack is so outdated that you can't find documentation anymore, if every change feels like defusing a bomb... maybe it's time for a fresh start.
 
-Obviously, this isn't always the right call. [Joel Spolsky&rsquo;s famous article about Netscape](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/) is required reading here. But the decision shouldn't be "never rewrite" or "always rewrite"—it should be based on honest evaluation:
+Obviously, this isn't always the right call. [Joel Spolsky's famous article about Netscape](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/) is required reading here. But the decision shouldn't be "never rewrite" or "always rewrite". It should be based on honest evaluation:
 
 - Can new developers become productive in a reasonable timeframe?
 - Is the current codebase preventing you from meeting business needs?
@@ -118,7 +118,7 @@ Sometimes the answer is yes, and that's okay.
 
 ## People that inspire me
 
-Before we dive into building, I want to highlight the voices that shaped my thinking. These aren't just random YouTubers I watch—they're people who embody the principles I've been advocating for. They prove that great software comes from clear thinking, not from complexity for complexity's sake.
+Before we get into building, I want to highlight the voices that shaped my thinking. These are the people whose ideas I've been borrowing all post. They prove that great software comes from clear thinking, not from complexity for complexity's sake.
 
 ### Theo
 
@@ -136,13 +136,13 @@ His willingness to challenge common assumptions resonates deeply with the philos
 
 {{< youtube F-9KWQByeU0 >}}
 
-While he primarily works with Go (a language I haven't used), his videos transcend language-specific syntax. What matters is ow he explains fundamental concepts in ways that apply regardless of your stack.
+While he primarily works with Go (a language I haven't used), his videos transcend language-specific syntax. What matters is how he explains fundamental concepts in ways that apply regardless of your stack.
 
 His approach reinforces my belief that **understanding core principles is more valuable than being married to specific technologies.**
 
 ### carykh
 
-**[carykh (Cary Huang)](https://www.youtube.com/@carykh)** was exploring AI, genetic algorithms, and evolutionary simulations back in 2018—long before AI became the buzzword it is today.
+**[carykh (Cary Huang)](https://www.youtube.com/@carykh)** was exploring AI, genetic algorithms, and evolutionary simulations back in 2018, long before AI became the buzzword it is today.
 
 {{< youtube y3B8YqeLCpY >}}
 
@@ -156,5 +156,5 @@ The one that really pushed me from "idea" to "let's actually *do* this" is **[Es
 
 {{< youtube sSpULGNHyoI >}}
 
-The video itself is dead simple: just a dude, a screen, and C code. No fancy PowerPoints, no slick graphics—just raw, unadulterated wisdom. What makes it powerful is how Eskil demonstrates that **large software doesn't have to mean complicated software**.
+The video itself is dead simple: just a dude, a screen, and C code. No fancy PowerPoints, no slick graphics, just solid advice. What makes it powerful is how Eskil demonstrates that **large software doesn't have to mean complicated software**.
 

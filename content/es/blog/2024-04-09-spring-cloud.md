@@ -36,22 +36,20 @@ Tenemos:
 
 Todo bien hasta acá. Entonces... ¿Qué es eso de "api-gateway"?
 
-Una API Gateway es la puerta principal de tu aplicación, asegurándose de que cada solicitud se dirija al destino correcto. Este gateway cumple varias funciones críticas y se puede aprovechar en distintos casos:
+Una API Gateway es la puerta principal de tu aplicación. Cada solicitud pasa por él, y la enruta al servicio correcto. Se encarga de:
 
 - **Routing:** El gateway dirige las solicitudes API entrantes al microservicio adecuado, permitiendo que una aplicación cliente haga peticiones usando un único endpoint en lugar de tener que manejar URL para cada servicio.
-- **Load balancing:** Distribuye las solicitudes entrantes de manera uniforme entre las instancias de un microservicio, mejorando así la escalabilidad y confiabilidad del sistema.
-- **Autenticación y autorización:** El gateway puede autenticar las solicitudes entrantes, asegurándose de que provengan de una fuente válida, y opcionalmente imponer controles de acceso, decidiendo a qué servicios puede acceder una solicitud válida.
+- **Load balancing:** Distribuye las solicitudes entrantes de manera uniforme entre las instancias de un microservicio, así podés agregar instancias sin tocar el cliente.
+- **Autenticación y autorización:** El gateway puede autenticar las solicitudes entrantes y opcionalmente imponer controles de acceso, decidiendo a qué servicios puede acceder cada solicitud.
 - **Rate limiting:** Para evitar que un solo servicio se sature, el gateway puede limitar la cantidad de peticiones que se hacen a un servicio en un determinado período.
 - **Cross-Cutting concerns:** Puede encargarse de otros aspectos como el registro de logs, monitoreo y seguridad en todos los servicios sin que haya que duplicar esfuerzos en cada microservicio.
 - **Aggregation:** El gateway puede agregar resultados de múltiples microservicios y retornar una respuesta consolidada al cliente, reduciendo la cantidad de idas y vueltas entre el cliente y el servidor.
 
 Casos de uso:
 
-- **Aplicaciones de comercio electrónico:** En un sistema de e-commerce, el gateway puede dirigir las solicitudes de búsqueda de productos al servicio de productos, la gestión del carrito al servicio de carrito y el procesamiento de pedidos al servicio de órdenes, ofreciendo una experiencia de compra fluida.
+- **Aplicaciones de comercio electrónico:** En un sistema de e-commerce, el gateway puede dirigir las solicitudes de búsqueda de productos al servicio de productos, la gestión del carrito al servicio de carrito y el procesamiento de pedidos al servicio de órdenes.
 - **Aplicaciones de IoT:** En plataformas de Internet de las Cosas, el gateway puede manejar solicitudes de millones de dispositivos, encaminándolas a los servicios adecuados para procesamiento de datos, administración de dispositivos y analíticas.
-- **Aplicaciones móviles:** Los backends móviles pueden aprovechar los API Gateways para simplificar la comunicación del lado del cliente, gestionar diferentes versiones de backend y agregar datos de múltiples fuentes.
-
-Al actuar como punto central para gestionar y dirigir el tráfico, un microservicio gateway mejora el mantenimiento, escalabilidad y seguridad de las aplicaciones en la nube.
+- **Aplicaciones móviles:** Los backends móviles pueden usar los API Gateways para simplificar la comunicación del lado del cliente, gestionar diferentes versiones de backend y agregar datos de múltiples fuentes.
 
 ## Ejemplo
 
@@ -104,9 +102,9 @@ Cuando llega una solicitud al API Gateway, ocurren los siguientes pasos:
 4. El gateway aplica cualquier estrategia de balanceo de carga configurada para seleccionar una instancia si hay varias disponibles.
 5. La solicitud se reenvía a la instancia de microservicio elegida para su manejo.
 
-Esta combinación de Spring Cloud Gateway y Eureka Client permite el enrutamiento dinámico basado en el descubrimiento de servicios, haciendo el sistema más resiliente y escalable.
+Esta combinación de Spring Cloud Gateway y Eureka Client permite el enrutamiento dinámico basado en el descubrimiento de servicios.
 
-La API Gateway no necesita estar configurado de forma estática con las ubicaciones de los microservicios. En cambio, los resuelve de forma dinámica, acomodando cambios en tiempo real en el panorama de microservicios, como eventos de escalado o servicios que se caen por mantenimiento.
+La API Gateway no necesita estar configurado de forma estática con las ubicaciones de los microservicios. En cambio, los resuelve al momento de cada solicitud y toma los cambios como eventos de escalado o servicios que se caen por mantenimiento.
 
 ## Naming-Server
 

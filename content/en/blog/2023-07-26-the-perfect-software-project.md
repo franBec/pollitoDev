@@ -54,7 +54,7 @@ However, here are some downsides:
 
 But in the end, it gets the job done.
 
-## Frontend + Backend
+## Frontend + backend
 
 _Separation just makes sense_
 
@@ -76,8 +76,8 @@ To overcome these challenges, you decided to split your restaurant into two dist
 
 Here's why this separation makes sense:
 
-1. **Improved Scalability**: With the frontend and backend separated, you can now expand either of them independently. If you want to accommodate more customers, you can focus on expanding the dining area (frontend) without affecting the kitchen's operations (backend).
-2. **Specialization and Efficiency**: Now that the kitchen staff can solely focus on cooking and inventory management, they become more efficient in their tasks. The waitstaff can concentrate on providing excellent service to customers without having to worry about food preparation.
+1. **Improved scalability**: With the frontend and backend separated, you can now expand either of them independently. If you want to accommodate more customers, you can focus on expanding the dining area (frontend) without affecting the kitchen's operations (backend).
+2. **Specialization and efficiency**: Now that the kitchen staff can solely focus on cooking and inventory management, they become more efficient in their tasks. The waitstaff can concentrate on providing excellent service to customers without having to worry about food preparation.
 3. **Flexibility**: With an independent frontend and backend, you have the flexibility to upgrade or replace one without necessarily touching the other. For example, you can revamp the menu and dining area (frontend) without changing the entire kitchen setup (backend).
 
 In web development terms:
@@ -90,8 +90,6 @@ By separating the frontend and backend, web developers gain the same advantages 
 - **Scalability**: Each part can be scaled independently, allowing developers to handle increased traffic on the frontend or optimize the backend for better performance.
 - **Specialization**: Developers with different skill sets can focus on their respective areas. Frontend developers specialize in creating appealing user interfaces, while backend developers focus on managing data and handling application logic.
 - **Flexibility**: Changes or updates to one part of the application can be done without affecting the other. For instance, redesigning the frontend without altering the backend's functionality.
-
-Overall, the split between frontend and backend allows for a more efficient and flexible web development process, making it easier to manage complex projects and deliver a better user experience to visitors.
 
 ## Microservices
 
@@ -106,21 +104,19 @@ Now, let's explore the pros and cons of transforming this city into a collection
 
 1. **Scalability**: With the mega-mall, if one business becomes extremely popular, it might create congestion and affect other businesses' operations. In a microservice city, if a particular service (e.g., shopping, entertainment, transportation) experiences high demand, it can scale independently without affecting others. This way, the city can efficiently manage growth and adapt to changing needs.
 2. **Flexibility**: Each building in the microservice city can be designed and upgraded independently. If a service needs a new feature or technology, its building can be updated without affecting others. This allows the city to stay up to date with the latest trends and advancements.
-3. **Fault Isolation**: In a mega-mall, if there's a fire or a security breach, it could impact the entire building and all businesses within it. In a microservice city, if a problem arises in one building, it can be contained to that specific area, reducing the risk of widespread disruption.
+3. **Fault isolation**: In a mega-mall, if there's a fire or a security breach, it could impact the entire building and all businesses within it. In a microservice city, if a problem arises in one building, it can be contained to that specific area, reducing the risk of widespread disruption.
 4. **Specialization**: Different businesses and services can specialize in what they do best. For example, one building could focus on shopping, another on healthcare, and another on entertainment. This specialization allows each service to excel and deliver high-quality experiences.
-5. **Development Speed**: Independent teams can work on different buildings simultaneously, speeding up the development process. Changes and updates can be implemented faster since they are confined to specific buildings and don't require coordination across the entire city.
+5. **Development speed**: Independent teams can work on different buildings simultaneously, speeding up the development process. Changes and updates can be implemented faster since they are confined to specific buildings and don't require coordination across the entire city.
 
 **Cons:**
 
 1. **Complexity**: Managing a city with many independent buildings requires coordination and communication between services. Similarly, microservices add complexity in terms of inter-service communication, deployment, and monitoring.
-2. **Infrastructure Overhead**: Each building needs its own infrastructure and resources, which can result in higher maintenance and operational costs compared to a single mega-mall.
-3. **Integration Challenges**: With many independent services, ensuring seamless integration between them can be more challenging than a monolith. Developers must implement robust communication protocols and handle potential issues arising from service interactions.
-4. **Deployment Complexity**: Deploying changes across multiple buildings (services) requires careful planning and coordination to avoid service disruptions.
-5. **Learning Curve**: Transitioning from a monolith to a microservice architecture can be a significant shift for the development team, requiring them to learn new concepts and best practices.
+2. **Infrastructure overhead**: Each building needs its own infrastructure and resources, which can result in higher maintenance and operational costs compared to a single mega-mall.
+3. **Integration challenges**: With many independent services, getting them to talk reliably is harder than in a monolith. You handle timeouts, retries and version mismatches yourself.
+4. **Deployment complexity**: Deploying changes across multiple buildings (services) requires careful planning and coordination to avoid service disruptions.
+5. **Learning curve**: Transitioning from a monolith to a microservice architecture can be a significant shift for the development team, requiring them to learn new concepts and best practices.
 
-In summary, a microservice architecture offers benefits like scalability, flexibility, fault isolation, specialization, and faster development. However, it comes with challenges related to complexity, infrastructure overhead, integration, deployment, and a learning curve.
-
-## There is not a perfect software project approach, isn&rsquo;t it?
+## There is not a perfect software project approach, isn't it?
 
 Exactly. It is more of a "what is expected the product to do" situation. So here are some phrases that can help you out when having to choose one approach
 

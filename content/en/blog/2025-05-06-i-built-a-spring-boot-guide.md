@@ -14,13 +14,9 @@ Interestingly, the seed for this "Spring Boot Guide" thing was planted with a so
 
 But as I got halfway through structuring the content, I had a bit of a realization. This was evolving into something much richer, something that could be far more dynamic and comprehensive than a static PDF. It felt like it deserved its own space, a place where I could continually update it and expand on topics. That's when I decided to spin it out into a dedicated guide on my own site.
 
-## What &ldquo;Pollito&rsquo;s Opinion on Spring Boot Development&rdquo; is all about
+## What "Pollito's Opinion on Spring Boot Development" is all about
 
-This resource isn't an encyclopedia, nor does it try to cover every niche aspect of Spring Boot. It's built on a few core principles, stemming directly from those initial project experiences:
-
-* **Real-world insights**: Learning from practical experiences and the actual challenges faced in Spring Boot projects. No fluff – just the honest truth about what works and why.
-* **Direct approach**: Skipping the overcomplicated jargon and focusing on clear, actionable advice. The goal is to help you jump into coding and building APIs without getting lost in excessive theory.
-* **Opinionated guidance**: Sharing a developer's take on Spring Boot. It's about leveraging practical experience to offer honest critique and guidance on common scenarios, focusing on solving real problems rather than just memorizing details.
+This resource isn't an encyclopedia, nor does it try to cover every niche aspect of Spring Boot. It's built on what I learned in those first projects: what works, what doesn't, and why. I skip the jargon, give you my honest take on common scenarios, and aim to get you building APIs instead of memorizing theory.
 
 ## Who is this guide for?
 
@@ -30,18 +26,18 @@ I created this guide specifically for developers who:
 * Prefer learning by doing and want to start building applications quickly.
 * Are looking for a practical entry point and want to skip the overwhelming theoretical dives you find elsewhere.
 
-My focus in this guide is squarely on building and shipping code. We'll bypass the extensive explanations of bean lifecycles and configurations (at least for the initial dive), and instead concentrate on the patterns and practices that matter 90% of the time when you're trying to deliver value.
+My focus in this guide is squarely on building and shipping code. We'll bypass the extensive explanations of bean lifecycles and configurations (at least at the start), and instead concentrate on the patterns and practices that matter 90% of the time when you're trying to deliver value.
 
-## Work in progress (but already valuable!)
+## Work in progress
 
-It's important to note that "Pollito's Opinion on Spring Boot Development" is currently a work in progress. I have more topics I want to cover and areas I plan to refine. However, I'm genuinely happy with the state it's in right now. I believe the current content already offers significant, practical value for anyone looking to get a solid, real-world-focused start with Spring Boot. Think of it as a living document that will continue to grow and improve.
+The guide is still a work in progress. I have more topics to cover, but I'm happy with the state it's in: the current content already gets you building and shipping Spring Boot services with a real-world focus.
 
-I've poured my experiences and personal perspective into this resource, hoping to make the initial steps into Spring Boot less daunting.
+I wrote it to make the first steps into Spring Boot less daunting.
 
-Ready to dive in and see my take? You can find "Pollito's Opinion on Spring Boot Development" at [springboot.pollito.tech](https://springboot.pollito.tech/)
+You can find "Pollito's Opinion on Spring Boot Development" at [springboot.pollito.tech](https://springboot.pollito.tech/)
 
 ![img.png](/uploads/2025-05-06-i-built-a-spring-boot-guide/landpage.png)
 
-I hope you find it valuable on your Spring Boot journey! Feedback is also welcome as it continues to evolve!
+If you try it, tell me what's missing.
 
 Happy coding! <🐤/>

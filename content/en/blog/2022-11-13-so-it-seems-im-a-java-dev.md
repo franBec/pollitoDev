@@ -10,7 +10,7 @@ thumbnail: /uploads/2022-11-13-so-it-seems-im-a-java-dev/DALLE20231219201504.png
 
 ## How it started
 
-A few weeks ago I received the typical message from a recruiter on LinkedIn \(“Hello, your profile is perfect for this position, I need someone who has the following blah-blah-blah skills”\). When reading the desired skills, I fulfilled several except for the detail of having +3 years of experience, so I responded by saying, "I only have one year of work experience, but I leave you my CV and my website."
+A few weeks ago I received the typical message from a recruiter on LinkedIn \("Hello, your profile is perfect for this position, I need someone who has the following blah-blah-blah skills"\). When reading the desired skills, I fulfilled several except for the detail of having +3 years of experience, so I responded by saying, "I only have one year of work experience, but I leave you my CV and my website."
 
 I coordinate an interview with her, and a few days later an interview with a project leader. These interviews had little technical load, I did not write a line of code, but they wanted to know about me, what I did in my day-to-day as a developer. It was all super comfortable and chill; I felt as if I was talking about programming with a classmate, not with a possible boss.
 

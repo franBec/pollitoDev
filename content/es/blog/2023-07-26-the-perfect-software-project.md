@@ -12,7 +12,7 @@ thumbnail: /uploads/2023-07-26-the-perfect-software-project/softwareDev.jpg
 
 _¿Cómo se vería el proyecto de software perfecto?_
 
-Creo que si me hubieran hecho esta pregunta cuando empecé mi camino como desarrollador web (septiembre 2021), hace un año (julio 2022) y ahora (julio 2023), hubieras recibido tres respuestas distintas. Eso significa que estoy aprendiendo y cambiando la perspectiva sobre cómo es “el proyecto de software perfecto”.
+Creo que si me hubieran hecho esta pregunta cuando empecé mi camino como desarrollador web (septiembre 2021), hace un año (julio 2022) y ahora (julio 2023), hubieras recibido tres respuestas distintas. Eso significa que estoy aprendiendo y cambiando la perspectiva sobre cómo es "el proyecto de software perfecto".
 
 Estas tres respuestas son:
 
@@ -30,7 +30,7 @@ _Una casa como una unidad única, que cumple con la tarea_
 
 Estoy 99.9% seguro de que esta es la primera arquitectura de software que aprendés, porque es la más intuitiva para arrancar. Además, la mayoría de los tutoriales y cursos optan por este enfoque.
 
-Un monolito es como una caja todoterreno, y para mí la mejor forma de explicarlo es usando la famosa “analogía de la casa”.
+Un monolito es como una caja todoterreno, y para mí la mejor forma de explicarlo es usando la famosa "analogía de la casa".
 
 Imaginá que estás construyendo una casa. En el desarrollo web monolítico tradicional, la casa entera se construye como una unidad única, con todas las habitaciones, funcionalidades e infraestructura conectadas en una sola estructura.
 
@@ -44,7 +44,7 @@ Algunos puntos clave sobre la arquitectura monolítica:
 
 1. **Todo en un solo lugar**: Igual que en una casa tenés todo bajo un mismo techo, una aplicación monolítica concentra su código, funciones y datos dentro de una sola base de código.
 2. **Simplicidad**: Construir la casa entera como una sola unidad puede ser directo y fácil de entender, ya que todo está en un mismo lugar.
-3. **Comunicación**: En un monolito, todas las “habitaciones” pueden comunicarse fácilmente entre sí, ya que forman parte de la misma estructura. De forma similar, en el desarrollo web, las distintas características de la aplicación pueden compartir datos y funcionalidades sin problemas.
+3. **Comunicación**: En un monolito, todas las "habitaciones" pueden comunicarse fácilmente entre sí, ya que forman parte de la misma estructura. De forma similar, en el desarrollo web, las distintas características de la aplicación pueden compartir datos y funcionalidades sin problemas.
 
 Sin embargo, acá algunos inconvenientes:
 
@@ -54,7 +54,7 @@ Sin embargo, acá algunos inconvenientes:
 
 Pero, al final, cumple con lo que se necesita.
 
-## Frontend + Backend
+## Frontend + backend
 
 _La separación simplemente tiene sentido_
 
@@ -91,8 +91,6 @@ Al separar el frontend y el backend, los desarrolladores obtienen las mismas ven
 - **Especialización**: Desarrolladores con distintas habilidades pueden enfocarse en sus áreas específicas. Los de frontend se encargan de crear interfaces visualmente atractivas, mientras que los de backend se concentran en manejar datos y la lógica de la aplicación.
 - **Flexibilidad**: Los cambios o actualizaciones en una parte de la aplicación se pueden hacer sin afectar a la otra. Por ejemplo, rediseñar el frontend sin alterar la funcionalidad del backend.
 
-En general, la división entre frontend y backend permite un proceso de desarrollo web más eficiente y flexible, facilitando la gestión de proyectos complejos y ofreciendo una mejor experiencia de usuario.
-
 ## Microservicios
 
 _Beneficios con desafíos_
@@ -115,11 +113,9 @@ Ahora, exploremos los pros y los contras de transformar esa ciudad en una colecc
 
 1. **Complejidad**: Manejar una ciudad con muchos edificios independientes requiere coordinación y comunicación entre servicios. De manera similar, los microservicios añaden complejidad en términos de comunicación entre servicios, despliegue y monitoreo.
 2. **Sobrecarga de infraestructura**: Cada edificio necesita su propia infraestructura y recursos, lo que puede traducirse en mayores costos de mantenimiento y operación en comparación con un único mega-centro comercial.
-3. **Desafíos de integración**: Con tantos servicios independientes, asegurar una integración fluida entre ellos puede ser más complicado que en un monolito. Los desarrolladores deben implementar protocolos de comunicación robustos y lidiar con posibles problemas en las interacciones entre servicios.
+3. **Desafíos de integración**: Con tantos servicios independientes, lograr que se comuniquen de forma confiable es más complicado que en un monolito. Los timeouts, reintentos y desajustes de versiones los manejás vos.
 4. **Complejidad en el despliegue**: Desplegar cambios a través de múltiples edificios (servicios) requiere un planeamiento y coordinación cuidadosos para evitar interrupciones en el servicio.
 5. **Curva de aprendizaje**: La transición de un monolito a una arquitectura de microservicios puede ser un cambio significativo para el equipo de desarrollo, requiriendo que aprendan nuevos conceptos y mejores prácticas.
-
-En resumen, una arquitectura de microservicios ofrece beneficios como escalabilidad, flexibilidad, aislamiento de fallos, especialización y un desarrollo más rápido. Sin embargo, también enfrenta desafíos relacionados con la complejidad, la sobrecarga de infraestructura, la integración, el despliegue y la curva de aprendizaje.
 
 ## No existe un enfoque perfecto para un proyecto de software, ¿verdad?
 

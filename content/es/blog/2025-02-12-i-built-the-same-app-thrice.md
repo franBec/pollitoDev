@@ -139,7 +139,7 @@ Java no es glamoroso, pero es cómodo.
 
 ## El primer amor: Groovy
 
-Mi viaje con Groovy empezó allá por 2021. Recordé que en la entrevista de laburo solo me preguntaron dos cosas:
+Empecé con Groovy allá por 2021. Recuerdo que en la entrevista de laburo solo me preguntaron dos cosas:
 
 - ¿Conocés Java?
 - ¿Conocés SQL?

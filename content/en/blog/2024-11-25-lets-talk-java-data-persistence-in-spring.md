@@ -31,7 +31,7 @@ thumbnail: /uploads/2024-11-25-lets-talk-java-data-persistence-in-spring/ryou_ya
   - Query generation from method names (e.g., `findByNameAndAge()`).
   - Pagination and sorting out of the box.
 
-### So... Who does what?
+### So... who does what?
 
 - **Hibernate**: Deals directly with the database, translating between objects and SQL.
 - **JPA**: Provides a blueprint for how Hibernate (or any ORM) should behave.
@@ -39,34 +39,34 @@ thumbnail: /uploads/2024-11-25-lets-talk-java-data-persistence-in-spring/ryou_ya
 
 ## Spring Boot with JPA
 
-The `spring-boot-starter-data-jpa` dependency does a lot of heavy lifting for you, but there are a few other things you’ll need to consider to make your Spring Boot project with JPA and Hibernate work seamlessly.
+The `spring-boot-starter-data-jpa` dependency does a lot of heavy lifting for you, but there are a few other things you'll need to consider to make your Spring Boot project with JPA and Hibernate work.
 
 1. **Database dependency**: You need a database driver (H2, MySQL, PostgreSQL, etc.). Spring Boot will automatically pick up the driver and configure Hibernate for the appropriate dialect based on your database.
 2. You need to **configure your database connection** and a few JPA properties in `application.properties` (or `application.yml`).
 3. **Entity classes**.
-4. **Repository interfaces**: You’ll need to create a repository interface that extends Spring Data’s interfaces, like `JpaRepository`.
+4. **Repository interfaces**: You'll need to create a repository interface that extends Spring Data's interfaces, like `JpaRepository`.
 
 **Do you need anything else?**
-- **No XML Configuration**: Spring Boot handles the configuration automatically.
-- **Advanced Queries**: Use `@Query` for custom queries if needed.
-- **Custom Configurations**: If you need specific Hibernate properties, you can define them under `spring.jpa.properties.*` in the `application.properties`.
+- **No XML configuration**: Spring Boot handles the configuration automatically.
+- **Advanced queries**: Use `@Query` for custom queries if needed.
+- **Custom configurations**: If you need specific Hibernate properties, you can define them under `spring.jpa.properties.*` in the `application.properties`.
 
-## What&rsquo;s the deal with eager/lazy loading?
+## What's the deal with eager/lazy loading?
 
-### What’s the difference?
+### What's the difference?
 
 | Aspect            | Lazy Loading                                                                                                                              | Eager Loading                                                                                                                               |
 |-------------------|-------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| Definition        | Associated data is loaded only when it’s accessed                                                                                         | Associated data is loaded immediately with the parent entity                                                                                |
+| Definition        | Associated data is loaded only when it's accessed                                                                                         | Associated data is loaded immediately with the parent entity                                                                                |
 | Advantages        | Saves memory by not loading unnecessary data                                                                                              | Simplifies access to related data without worrying about session/transaction boundaries                                                     |
 | Disadvantages     | - Requires an active Hibernate session; accessing outside results in LazyInitializationException. - Can lead to N+1 problem if mismanaged | - Loads unnecessary data, potentially wasting memory and processing time. - Can result in large, complex queries that slow down performance |
 | Use Case          | Best for scenarios where related data is not always needed                                                                                | Best for scenarios where related data is always required                                                                                    |
 | Hibernate Default | LAZY: For `@OneToMany` and `@ManyToMany`                                                                                                  | EAGER: For `@ManyToOne` and `@OneToOne`                                                                                                     |
 
-### Who’s responsible for lazy/eager loading?
+### Who's responsible for lazy/eager loading?
 
 - **JPA and Hibernate**: JPA defines whether a relationship (@OneToMany, @ManyToOne, etc.) is loaded lazily or eagerly. Hibernate, as the default ORM, implements the behavior.
-- **You (the Developer!)**: As the developer, you decide when and where to use eager or lazy loading based on:
+- **You (the developer!)**: As the developer, you decide when and where to use eager or lazy loading based on:
   - **The use case**: Do you need the associated data every time, or only occasionally?
   - **The performance impact**: Is it better to fetch everything in one go or defer the fetching until necessary?
 
@@ -74,8 +74,8 @@ The `spring-boot-starter-data-jpa` dependency does a lot of heavy lifting for yo
 
 **LazyInitializationException**.
 
-- **What Happens?**: Lazy-loaded data is accessed outside a transaction or Hibernate session, leading to an exception.
-- **How to Fix?**: Use `@Transactional` to keep the session open
+- **What happens?**: Lazy-loaded data is accessed outside a transaction or Hibernate session, leading to an exception.
+- **How to fix?**: Use `@Transactional` to keep the session open
 
 ```java
 @Transactional
@@ -87,8 +87,8 @@ public List<Post> getUserPosts(Long userId) {
 
 **N+1 problem**.
 
-- **What happens?**: Lazy loading triggers multiple queries—one for the parent entity and one for each associated entity.
-- **How to Fix?**:
+- **What happens?**: Lazy loading triggers multiple queries: one for the parent entity and one for each associated entity.
+- **How to fix?**:
   - Use `JOIN FETCH` in queries.
   - Use `EntityGraph` to control what is eagerly fetched dynamically.
 
@@ -101,14 +101,14 @@ Optional<User> findUserWithPosts(@Param("id") Long id);
 @EntityGraph(attributePaths = {"posts"})
 Optional<User> findById(Long id);
 ```
-**Overfetching with Eager Loading**.
+**Overfetching with eager loading**.
 
 - **What happens?**: Eager loading fetches unnecessary data, increasing query size and memory usage.
-- **How to Fix?**: Switch to `FetchType.LAZY` for relationships you rarely use.
+- **How to fix?**: Switch to `FetchType.LAZY` for relationships you rarely use.
 
-### Best Practices
-1. **Default to lazy**: Use `FetchType.LAZY` unless you’re absolutely sure the data is always needed.
+### Best practices
+1. **Default to lazy**: Use `FetchType.LAZY` unless you're absolutely sure the data is always needed.
 2. **Transactional scope**: Ensure lazy-loaded data is accessed within an active transaction.
 3. **Optimize queries**: Use `JOIN FETCH` or `EntityGraph` for specific use cases that require associated data.
-4. **Profile and monitor**: Use tools like Hibernate’s SQL logging or JPA metamodel to monitor what queries are being executed.
+4. **Profile and monitor**: Use tools like Hibernate's SQL logging or JPA metamodel to monitor what queries are being executed.
 5. **Avoid fetching large collections**: For `@OneToMany` or similar relationships, paginate the results when possible.

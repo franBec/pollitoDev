@@ -18,7 +18,7 @@ La filosofía que planteamos acá no es que sea revolucionaria. Es volver a los 
 
 Antes de que elijamos la primera herramienta, te comparto mi enfoque personal para armar proyectos de software grandes.
 
-## Mi Mentalidad para Proyectos de Software
+## Mi mentalidad para proyectos de software
 
 ### El buen código tiene dos requisitos
 
@@ -32,7 +32,7 @@ Así de simple. No me importa si usa el último framework o sigue cada [principi
 Que puedas dividir tu aplicación en 47 microservicios no significa que *debas* hacerlo.
 
 -   Probablemente no necesites un enfoque de microservicios (en serio, posta que no).
--   No hagas sobre-ingeniería—al menos no sin una razón *realmente* buena.
+-   No hagas sobre-ingeniería, al menos no sin una razón *realmente* buena.
 -   ¿Ese stack tecnológico nuevo y fancy? Está bueno, pero ¿resuelve un problema real que tenés, o solo queda bien en tu LinkedIn?
 
 **Los costos ocultos de la sobre-ingeniería:**
@@ -50,7 +50,7 @@ Pensá las decisiones de arquitectura como condimentar la comida. Un poquito rea
 
 ### El software no necesita ser excesivamente complicado para ser efectivo
 
-He notado que los líderes técnicos, arquitectos y quienes toman las decisiones de infraestructura a menudo tienen una fascinación por los diseños complejos. Quizás es para alimentar sus egos, quizás para justificar sus salarios—sinceramente, no sé.
+He notado que los líderes técnicos, arquitectos y quienes toman las decisiones de infraestructura a menudo tienen una fascinación por los diseños complejos. Quizás es para alimentar sus egos, quizás para justificar sus salarios. Sinceramente, no sé.
 
 Muchos de ellos probablemente fueron grandes desarrolladores en el pasado y se esforzaron mucho para llegar a sus roles actuales. Pero **cuanto más tiempo pasan sin codear, más desconectados de la realidad parecen estar**.
 
@@ -83,7 +83,7 @@ La mayor parte del software que usás todos los días no fue construido por pers
 
 La verdadera maestría no está en conocer cada detalle, sino en entender cómo usar y combinar abstracciones de manera efectiva para resolver problemas del mundo real. Enfocate en construir y aprender; la etiqueta de "experto" seguirá, no precederá, tus logros.
 
-### Tamaño del proyecto ≠ Tamaño del equipo
+### Tamaño del proyecto ≠ tamaño del equipo
 
 Como dijo [Frederick P. Brooks, Jr](https://es.wikipedia.org/wiki/Fred_Brooks):
 
@@ -110,11 +110,11 @@ Equipos chicos y enfocados pueden construir cosas increíbles cuando no están d
 
 ### A veces, reescribir vale la pena
 
-A veces, vale la pena considerar reescribir algo en lugar de seguir manteniéndolo—**especialmente cuando no queda nadie del equipo original que lo escribió**.
+A veces, vale la pena considerar reescribir algo en lugar de seguir manteniéndolo, **especialmente cuando no queda nadie del equipo original que lo escribió**.
 
 Si pasás más tiempo intentando entender qué hace el código que realmente construyendo nuevas funcionalidades, si el stack tech está tan obsoleto que ya no encontrás documentación, si cada cambio se siente como desactivar una bomba... quizás sea hora de un nuevo comienzo.
 
-Obviamente, esta no siempre es la decisión correcta. El famoso artículo de [Joel Spolsky sobre Netscape](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/) es lectura obligada acá. Pero la decisión no debería ser "nunca reescribir" o "siempre reescribir"—debería basarse en una evaluación honesta:
+Obviamente, esta no siempre es la decisión correcta. El famoso artículo de [Joel Spolsky sobre Netscape](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/) es lectura obligada acá. Pero la decisión no debería ser "nunca reescribir" o "siempre reescribir". Debería basarse en una evaluación honesta:
 
 -   ¿Pueden los nuevos desarrolladores volverse productivos en un plazo razonable?
 -   ¿La base de código actual te impide satisfacer las necesidades del negocio?
@@ -123,9 +123,9 @@ Obviamente, esta no siempre es la decisión correcta. El famoso artículo de [Jo
 
 A veces la respuesta es sí, y está bien.
 
-## Gente Que Me Inspira
+## Gente que me inspira
 
-Antes de que nos metamos de lleno a construir, quiero destacar las voces que moldearon mi forma de pensar. No son solo YouTubers random que miro—son personas que encarnan los principios que estuve defendiendo. Prueban que un gran software nace de un pensamiento claro, no de la complejidad por la complejidad misma.
+Antes de que nos metamos de lleno a construir, quiero destacar las voces que moldearon mi forma de pensar. Son las personas cuyas ideas estuve tomando prestadas en todo el post. Prueban que un gran software nace de un pensamiento claro, no de la complejidad por la complejidad misma.
 
 ### Theo
 
@@ -149,7 +149,7 @@ Su enfoque refuerza mi creencia de que **entender los principios fundamentales e
 
 ### carykh
 
-**[carykh (Cary Huang)](https://www.youtube.com/@carykh)** ya exploraba IA, algoritmos genéticos y simulaciones evolutivas allá por 2018—mucho antes de que la IA se convirtiera en la palabra de moda que es hoy.
+**[carykh (Cary Huang)](https://www.youtube.com/@carykh)** ya exploraba IA, algoritmos genéticos y simulaciones evolutivas allá por 2018, mucho antes de que la IA se convirtiera en la palabra de moda que es hoy.
 
 {{< youtube y3B8YqeLCpY >}}
 
@@ -163,5 +163,5 @@ El que realmente me impulsó de 'idea' a 'che, vamos a *hacer* esto posta' es el
 
 {{< youtube sSpULGNHyoI >}}
 
-El video en sí es recontra simple: solo un chabón, una pantalla y código C. Nada de PowerPoints fancy, ni gráficos pulcros—solo sabiduría pura y dura. Lo que lo hace poderoso es cómo Eskil demuestra que **software grande no tiene por qué significar software complicado**.
+El video en sí es recontra simple: solo un chabón, una pantalla y código C. Nada de PowerPoints fancy, ni gráficos pulcros, solo consejos sólidos. Lo que lo hace poderoso es cómo Eskil demuestra que **software grande no tiene por qué significar software complicado**.
 

@@ -10,7 +10,7 @@ thumbnail: /uploads/2022-11-13-so-it-seems-im-a-java-dev/DALLE20231219201504.png
 
 ## Cómo empezó
 
-Hace unas semanas recibí el típico mensaje de una reclutadora en LinkedIn (“Hola, tu perfil es perfecto para este puesto, necesito a alguien que tenga las siguientes habilidades blah-blah-blah”). Al leer las habilidades requeridas, cumplía varias, salvo el detalle de tener más de 3 años de experiencia, así que respondí diciendo: "Solo tengo un año de experiencia laboral, pero te dejo mi CV y mi sitio web."
+Hace unas semanas recibí el típico mensaje de una reclutadora en LinkedIn ("Hola, tu perfil es perfecto para este puesto, necesito a alguien que tenga las siguientes habilidades blah-blah-blah"). Al leer las habilidades requeridas, cumplía varias, salvo el detalle de tener más de 3 años de experiencia, así que respondí diciendo: "Solo tengo un año de experiencia laboral, pero te dejo mi CV y mi sitio web."
 
 Coordiné una entrevista con ella y, unos días después, otra con un líder de proyecto. Estas entrevistas no tuvieron mucha carga técnica; no escribí ni una línea de código, pero querían saber de mí, de lo que hacía en mi día a día como desarrollador. Todo fue supercómodo y relajado; me sentí como si estuviera charlando de programación con un compañero de clase, y nada de estar frente a un posible jefe.
 
@@ -25,7 +25,7 @@ Para mí, Java es como el helado de limón, un sabor que nunca pediría, pero qu
 Entonces… ¿Valió la pena renunciar a un laburo en el que estaba re cómodo programando en entornos que conocía, sin preocupaciones ni exigencias reales, para perderme en un proyecto desconocido, con gente que no conozco? Creo que cualquiera habría dicho que no, pero fue cuando dije que sí, por las siguientes razones:
 
 - Hay un montón de formas de hacer desarrollo web, y si nunca salgo de mi zona, solo voy a conocer una.
-- Aunque Java es el “lenguaje verboso que obliga a que todo sea un objeto”, se usa muchísimo en el ámbito empresarial. Dominar Java me va a permitir conversar con mucha gente del mundo del desarrollo.
+- Aunque Java es el "lenguaje verboso que obliga a que todo sea un objeto", se usa muchísimo en el ámbito empresarial. Dominar Java me va a permitir conversar con mucha gente del mundo del desarrollo.
 
 ## La razón principal
 
