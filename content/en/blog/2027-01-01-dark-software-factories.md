@@ -5,7 +5,6 @@ date: 2027-01-01
 description: "A friend asked me if I was doing 100% vibe coding and I couldn't answer cleanly. So I read a pile of posts about dark software factories: where the term comes from, how people build one, and why they fail."
 categories: ["Programming talk"]
 thumbnail: /uploads/2027-01-01-dark-software-factories/thumbnail.png
-draft: true
 ---
 
 This post is part of my [Programming talk blog series](/en/categories/programming-talk/).

@@ -5,7 +5,6 @@ date: 2027-01-01
 description: "Un amigo me preguntó si estaba haciendo 100% vibe coding y no pude contestar de forma limpia. Así que leí un montón de posts sobre fábricas de software oscuras: de dónde viene el término, cómo se arma una, y por qué fallan."
 categories: ["Programming talk"]
 thumbnail: /uploads/2027-01-01-dark-software-factories/thumbnail.png
-draft: true
 ---
 
 Este post es parte de mi [serie de blogs sobre Programming talk](/es/categories/programming-talk/).

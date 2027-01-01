@@ -5,7 +5,6 @@ date: 2027-01-01
 description: "My warm lights factory in practice: the skills I joinked and the ones I wrote, guardrails that live in the build, a USD 12.30 a month harness, and the single review loop I run before every commit on my current project."
 categories: ["Programming talk"]
 thumbnail: /uploads/2027-01-01-warm-lights-factory/thumbnail.png
-draft: true
 ---
 
 This post is part of my [Programming talk blog series](/en/categories/programming-talk/), and it's the second half of [dark software factories](/en/blog/2027-01-01-dark-software-factories). There I went over the theory: factories where agents build everything and no human reads the code, and why they tend to rot the codebase while the tests stay green. My answer is to keep the lights on, and this post is the practical version: what my factory needs before it can run, and how I work on a real project with it.

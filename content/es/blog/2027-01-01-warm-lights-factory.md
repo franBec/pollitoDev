@@ -5,7 +5,6 @@ date: 2027-01-01
 description: "Mi fábrica de luces cálidas en la práctica: las skills que tomé prestadas y las que escribí, guardrails que viven en el build, un harness de USD 12.30 por mes, y el único loop de review que ejecuto antes de cada commit en mi proyecto actual."
 categories: ["Programming talk"]
 thumbnail: /uploads/2027-01-01-warm-lights-factory/thumbnail.png
-draft: true
 ---
 
 Este post es parte de mi [serie de blogs sobre Programming talk](/es/categories/programming-talk/), y es la segunda parte de [fábricas de software oscuras](/es/blog/2027-01-01-dark-software-factories). Ahí repasé la teoría: fábricas donde los agentes construyen todo y ningún humano lee el código, y por qué tienden a podrir el codebase mientras los tests quedan en verde. Mi respuesta es mantener las luces prendidas, y este post es la versión práctica: lo que mi fábrica necesita antes de poder correr, y cómo trabajo en un proyecto real con ella.
