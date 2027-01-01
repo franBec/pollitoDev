@@ -1,14 +1,14 @@
 ---
 author: "Franco Becvort"
 title: "Warm lights factory"
-date: 2026-12-31
+date: 2027-01-01
 description: "My warm lights factory in practice: the skills I joinked and the ones I wrote, guardrails that live in the build, a USD 12.30 a month harness, and the single review loop I run before every commit on my current project."
 categories: ["Programming talk"]
-thumbnail: /uploads/2026-12-31-warm-lights-factory/thumbnail.png
+thumbnail: /uploads/2027-01-01-warm-lights-factory/thumbnail.png
 draft: true
 ---
 
-This post is part of my [Programming talk blog series](/en/categories/programming-talk/), and it's the second half of [dark software factories](/en/blog/2026-12-31-dark-software-factories). There I went over the theory: factories where agents build everything and no human reads the code, and why they tend to rot the codebase while the tests stay green. My answer is to keep the lights on, and this post is the practical version: what my factory needs before it can run, and how I work on a real project with it.
+This post is part of my [Programming talk blog series](/en/categories/programming-talk/), and it's the second half of [dark software factories](/en/blog/2027-01-01-dark-software-factories). There I went over the theory: factories where agents build everything and no human reads the code, and why they tend to rot the codebase while the tests stay green. My answer is to keep the lights on, and this post is the practical version: what my factory needs before it can run, and how I work on a real project with it.
 
 Why "warm lights"? I like warm lights. At home I refuse to turn on the big white ceiling lamp and I live by the desk lamp instead. It's dim, it's yellow, and I can see everything I need to see. Full darkness makes me uneasy, and so does operating at stadium floodlights. Somewhere in between there's a level of light where I'm comfortable working, and that's also where I want my factories.
 
@@ -296,7 +296,7 @@ First: what I describe here works for me, and it is not applicable to every proj
 
 Second, this screenshot:
 
-![A tweet from ThePrimeagen: I have officially hit the 'I cannot believe I use to program by hand' phase](/uploads/2026-12-31-warm-lights-factory/primagen-tweet.png)
+![A tweet from ThePrimeagen: I have officially hit the 'I cannot believe I use to program by hand' phase](/uploads/2027-01-01-warm-lights-factory/primagen-tweet.png)
 
 The approach I explain here could be obsolete in the next six months. The models get better with every release, and every capability that moves into the model is one less thing my workflow has to carry. Some of it won't be obsolete though. The guardrails live in the build, not in the model, so they survive every release. The habit of proving work instead of asserting it survives. And the part where I decide where the lights go, that one is staying on my desk lamp setting for a while.
 

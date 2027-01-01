@@ -1,10 +1,10 @@
 ---
 author: "Franco Becvort"
 title: "Dark software factories"
-date: 2026-12-31
+date: 2027-01-01
 description: "A friend asked me if I was doing 100% vibe coding and I couldn't answer cleanly. So I read a pile of posts about dark software factories: where the term comes from, how people build one, and why they fail."
 categories: ["Programming talk"]
-thumbnail: /uploads/2026-12-31-dark-software-factories/thumbnail.png
+thumbnail: /uploads/2027-01-01-dark-software-factories/thumbnail.png
 draft: true
 ---
 
@@ -14,13 +14,13 @@ This post is part of my [Programming talk blog series](/en/categories/programmin
 
 A few days ago a friend sent me this on WhatsApp.
 
-![A WhatsApp conversation where a friend asks if I have any active development with AI, any project with full AI, like 100% vibe coding](/uploads/2026-12-31-dark-software-factories/hector-whatsapp.png)
+![A WhatsApp conversation where a friend asks if I have any active development with AI, any project with full AI, like 100% vibe coding](/uploads/2027-01-01-dark-software-factories/hector-whatsapp.png)
 
 > bro: do you have any active development with AI? Like, are you currently developing any project with full AI? Like 100% vibe coding?
 
 I've been experimenting with AI workflows on personal projects for months and I still didn't have a clean answer. Worse: I've been yapping about this with my partner, a non-tech person, and at therapy, where the person asking about work is also a non-tech person. Every retelling came out different. My ideas were all over the place, and the polite confused nods I got back were not a good sign.
 
-This post is me putting those ideas in order. It got long, so it ships in two parts. This one is the theory: what a dark software factory is, how people build them, and why they fail. The second one, [warm lights factory](/en/blog/2026-12-31-warm-lights-factory), is what I actually do in my own project, which is a lot less dark.
+This post is me putting those ideas in order. It got long, so it ships in two parts. This one is the theory: what a dark software factory is, how people build them, and why they fail. The second one, [warm lights factory](/en/blog/2027-01-01-warm-lights-factory), is what I actually do in my own project, which is a lot less dark.
 
 ## Take out the pink colored glasses
 
@@ -126,4 +126,4 @@ Put the code review back. Do a little planning up front, to reduce the odds of a
 
 [A lit factory](https://addyosmani.com/blog/software-factories/) is the same pipeline as a dark one, with the lights left on where judgment lives. The agents still do most of the building. A human reads what comes out before it ships. And the judgment doesn't only sit at the end of the line: the biggest chunk of it moves upstream, to the product, the design and the architecture, before an agent starts a loop. Reviewing a 200-line plan is cheaper than reviewing 2,000 generated lines.
 
-In the next post I go from theory to my actual setup: the skills, the guardrails, the harness, and the one review loop I actually run. [Warm lights factory](/en/blog/2026-12-31-warm-lights-factory).
+In the next post I go from theory to my actual setup: the skills, the guardrails, the harness, and the one review loop I actually run. [Warm lights factory](/en/blog/2027-01-01-warm-lights-factory).
