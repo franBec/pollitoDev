@@ -2,7 +2,7 @@
 author: "Franco Becvort"
 title: "Fábrica de luces cálidas"
 date: 2027-01-01
-description: "Mi fábrica de luces cálidas en la práctica: las skills que joinkué y las que escribí, guardrails que viven en el build, un harness de USD 12.30 por mes, y el único loop de review que corro antes de cada commit en mi proyecto actual."
+description: "Mi fábrica de luces cálidas en la práctica: las skills que tomé prestadas y las que escribí, guardrails que viven en el build, un harness de USD 12.30 por mes, y el único loop de review que ejecuto antes de cada commit en mi proyecto actual."
 categories: ["Programming talk"]
 thumbnail: /uploads/2027-01-01-warm-lights-factory/thumbnail.png
 draft: true
@@ -14,7 +14,7 @@ Este post es parte de mi [serie de blogs sobre Programming talk](/es/categories/
 
 ## El proyecto
 
-El proyecto es un monorepo privado donde estoy portando dos sistemas a Java 11. Uno es el portal ciudadano de una municipalidad, el otro es su sistema de compras. Las apps legacy son Grails 3 de mediados de la década de 2010, las rewrites son Spring Boot 2.7 contra los mismos backups de staging de SQL Server, y las dos UIs son Thymeleaf con htmx. Los repos legacy están congelados y en solo lectura, lo que significa que el spec es el código viejo: mensajes verbatim, orden de validación exacto, desvíos registrados cuando la rewrite lo hace mejor.
+El proyecto es un monorepo privado donde estoy portando dos sistemas a Java 11, una versión dictada por las limitaciones de runtime e infraestructura. Uno es el portal ciudadano de una municipalidad, el otro es su sistema de compras. Las apps legacy son Grails 3 de mediados de la década de 2010, las rewrites son Spring Boot 2.7 contra los mismos backups de staging de SQL Server, y las dos UIs son Thymeleaf con htmx. Los repos legacy están congelados y en solo lectura, lo que significa que el spec es el código viejo: mensajes verbatim, orden de validación exacto, desvíos registrados cuando la rewrite lo hace mejor.
 
 Tristemente no puedo compartir el codebase. Lo que puedo compartir es la forma de la cosa y cómo trabajo sobre ella, que es la parte que se transfiere igual.
 
@@ -24,7 +24,7 @@ Tristemente no puedo compartir el codebase. Lo que puedo compartir es la forma d
 
 Las skills son archivos markdown que el agente carga cuando la tarea coincide. Las mías van en dos grupos.
 
-Las globales viajan conmigo a todos los proyectos, y las presenté en [el post anterior](/es/blog/2026-12-02-guardrails-not-prompts):
+Las globales viajan conmigo a todos los proyectos, y las presenté en [un post anterior](/es/blog/2026-12-02-guardrails-not-prompts):
 
 - [caveman](https://github.com/JuliusBrussee/caveman), respuestas cortas que mantienen cada dato técnico
 - [grilling](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling), me interroga los planes antes de escribir código
@@ -33,14 +33,14 @@ Las globales viajan conmigo a todos los proyectos, y las presenté en [el post a
 - [unslop](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop), saca las marcas de IA de la escritura
 - [cavecrew](https://github.com/franBec/nixos-dotfiles/tree/main/home-manager/opencode/skills/cavecrew), mi propio trío de subagents: uno encuentra código, uno hace ediciones chicas, uno revisa diffs
 
-Algunas están joinkueadas literal, otras están fuertemente modificadas para mi gusto y workflow. Si querés alguna, seguí su readme e instalalas como indican, o clonalas y customizalas a tus necesidades y harness. Las skills son markdown al final.
+Algunas las tomé tal cual de sus repos, otras están fuertemente modificadas para mi gusto y workflow. Si querés alguna, seguí su readme e instalalas como indican, o clonalas y customizalas a tus necesidades y harness. Las skills son markdown al final.
 
 Las custom creadas para este proyecto son:
 
 - `spring-hexagon`, la anatomía de módulos y las convenciones para ambas apps
 - `grails-to-spring`, el ciclo de porteo: leer el legacy, verificar contra el schema y los datos de staging, registrar desvíos
 - `pr-flow`, el procedimiento de entrega: branches, verificación, evidencia del PR
-- `htmx-guidance` y `htmx-debugging`, para el stack de UI, joinkueadas de [las propias agent skills de htmx](https://github.com/bigskysoftware/htmx/tree/four/src/skills)
+- `htmx-guidance` y `htmx-debugging`, para el stack de UI, tomadas de [las propias agent skills de htmx](https://github.com/bigskysoftware/htmx/tree/four/src/skills)
 - `staging-e2e` y `staging-mssql-backup`, para correr contra las bases de staging reales
 
 ### Guardrails
@@ -85,7 +85,7 @@ CURRENT_REASONS entry naming why Cucumber cannot reach it
 
 El mensaje de error te dice qué hacer, que es la mitad de la razón por la que esto funciona.
 
-Todo esto se sienta en la punta de arriba de [la pirámide de confianza del post anterior](/es/blog/2026-12-02-guardrails-not-prompts): una regla sobre la que el build falla le gana a una regla en prosa, siempre.
+Todo esto se sienta en la punta de arriba de [la pirámide de confianza de un post anterior](/es/blog/2026-12-02-guardrails-not-prompts): una regla sobre la que el build falla le gana a una regla en prosa, siempre.
 
 ### Un harness de LLM
 
@@ -95,28 +95,28 @@ Mi setup, desde la experiencia personal: [opencode v2 en desktop](https://openco
 
 Lo que importa más que el precio: el harness es agnóstico del modelo. Las skills, los guardrails y los comandos viven en los repos, no en el modelo. Si mañana cambio de proveedor, o un modelo desaparece, la fábrica sigue corriendo.
 
-## Cómo la corro
+## Cómo la ejecuto
 
 Ahora sí, el workflow. Una feature nueva va más o menos así:
 
 {{< mermaid >}}
 flowchart TD
-  Z[backlog, specs and notes] --> A["/next-slice in an old session"]
-  A --> B[fresh session, paste the plan]
-  B --> C{open decisions}
-  C -->|I pick, or ask to rephrase| D[plan approved]
-  D --> E[agent implements and runs the app itself]
-  E --> F[cavecrew-reviewer subagent, fresh context]
-  F -->|findings worth fixing| E
-  F -->|no issues| G[commit and open the PR]
-  G --> H[I scroll the diff]
+  Z[backlog, specs y notas] --> A["/next-slice en una sesión vieja"]
+  A --> B[sesión fresca, pegar el plan]
+  B --> C{decisiones abiertas}
+  C -->|yo elijo, o pido reexplicar| D[plan aprobado]
+  D --> E[el agente implementa y ejecuta la app él mismo]
+  E --> F[subagent cavecrew-reviewer, contexto fresco]
+  F -->|findings que vale la pena arreglar| E
+  F -->|sin issues| G[commit y abrir el PR]
+  G --> H[yo hago scroll del diff]
   classDef human fill:#fdf3d8,stroke:#c8a24a,color:#5a4a1f
   classDef ai fill:#e8eef7,stroke:#5b7fb5,color:#1f3a5f
   class Z,D,H human
   class A,B,C,E,F,G ai
 {{< /mermaid >}}
 
-Los nodos amarillos son los pasos humanos. Los azules corren solos.
+Los nodos amarillos son los pasos humanos. Los azules se ejecutan solos.
 
 ### Paso cero: el backlog
 
@@ -126,11 +126,11 @@ En este repo es markdown. Un árbol simplificado de la carpeta, con qué trackea
 
 ```text
 .opencode/plan/
-├── roadmap.md        the wave order: what gets built, in which sequence
-├── ledger.md         the decisions log, the hard constraints, the status per area
+├── roadmap.md        el orden de oleadas: qué se construye, en qué secuencia
+├── ledger.md         el log de decisiones, los hard constraints, el estado por área
 └── contexts/
-    ├── <area-a>.md   one note per feature area, with a Pending list
-    └── <area-b>.md   same shape; the next slice is the first open item here
+    ├── <area-a>.md   una nota por área de feature, con una lista Pending
+    └── <area-b>.md   misma forma; la próxima slice es el primer ítem abierto acá
 ```
 
 La próxima slice es el primer ítem abierto en una context note, cotejado contra lo que el código realmente muestra.
@@ -139,7 +139,7 @@ Hay frameworks de spec-driven development hechos para ayudar exactamente con est
 
 ### Paso uno: /next-slice
 
-Corro `/next-slice` en una sesión existente. Es un comando custom, y en una frase arma un prompt de handoff para que una sesión fresca planee la próxima slice. La idea no es mía: la mayoría de los frameworks de spec-driven development tienen su propia implementación, y la idea es la misma en todos. Mirá el backlog, comparalo contra el estado de git, determiná qué sigue. El mío lee ese backlog, junta el hash baseline del legacy, la evidencia de base de datos y el código que la slice va a tocar, y escupe exactamente un bloque markdown que arranca con `Paste this into a fresh session:`. Acá va un pedazo redactado de un output real:
+Ejecuto `/next-slice` en una sesión existente. Es un comando custom, y en una frase arma un prompt de handoff para que una sesión fresca planee la próxima slice. La idea no es mía: la mayoría de los frameworks de spec-driven development tienen su propia implementación, y la idea es la misma en todos. Mirá el backlog, comparalo contra el estado de git, determiná qué sigue. El mío lee ese backlog, junta el hash baseline del legacy, la evidencia de base de datos y el código que la slice va a tocar, y escupe exactamente un bloque markdown que arranca con `Paste this into a fresh session:`. Acá va un pedazo redactado de un output real:
 
 ```markdown
 Paste this into a fresh session:
@@ -212,11 +212,11 @@ El planner vuelve con "Open decisions", una por cada pregunta de diseño que no 
      deviation in the ledger.
 ```
 
-Cuando el plan recibe un LGTM, la misma sesión pasa a la implementación.
+Cuando el plan recibe el visto bueno, la misma sesión pasa a la implementación.
 
 ### Paso tres: el agente implementa y se chequea solo
 
-El agente implementa la slice y corre la app él mismo para chequear su propio trabajo. En este repo eso significa:
+El agente implementa la slice y ejecuta la app él mismo para chequear su propio trabajo. En este repo eso significa:
 
 - los test lanes: comandos gradle escalonados, desde un lane rápido sin base de datos hasta la suite completa
 - los escenarios de [Cucumber](https://cucumber.io/docs/) para el área tocada
@@ -234,7 +234,7 @@ Cuando un review vuelve sin issues, la slice está lista.
 
 ### Paso cinco: los gateways del PR
 
-El PR mismo pasa por gateways, y todos viven en el repo. El template es el principal, redactado:
+El PR mismo pasa por gateways, y todos viven en el repo. El template, redactado:
 
 ````markdown
 ## What and why
@@ -286,7 +286,7 @@ private static final Pattern BROAD =
 void broadCatchesMustRethrow() { ... }
 ```
 
-Ese es el volante completo. Cada rareza que veo hace imposible el error de la próxima sesión, y la fábrica queda un poco más mía.
+Así cierra el círculo. Cada rareza que veo hace imposible el error de la próxima sesión, y la fábrica queda un poco más mía.
 
 ## Es un work in progress constante
 

@@ -14,7 +14,7 @@ Why "warm lights"? I like warm lights. At home I refuse to turn on the big white
 
 ## The project
 
-The project is a private monorepo where I'm porting two systems to Java 11. One is the citizen portal of a municipality, the other is its procurement system. Both legacy apps are Grails 3 from the mid 2010s, both rewrites are Spring Boot 2.7 against the same SQL Server staging backups, and both UIs are Thymeleaf with htmx. The legacy repos are frozen and read-only, which means the spec is the old code: verbatim messages, exact validation order, recorded deviations when the rewrite does it better.
+The project is a private monorepo where I'm porting two systems to Java 11, a version dictated by runtime and infrastructure limitations. One is the citizen portal of a municipality, the other is its procurement system. Both legacy apps are Grails 3 from the mid 2010s, both rewrites are Spring Boot 2.7 against the same SQL Server staging backups, and both UIs are Thymeleaf with htmx. The legacy repos are frozen and read-only, which means the spec is the old code: verbatim messages, exact validation order, recorded deviations when the rewrite does it better.
 
 Sadly I can't share the codebase. What I can share is the shape of the thing and how I work on it, which is the part that transfers anyway.
 
@@ -24,7 +24,7 @@ Sadly I can't share the codebase. What I can share is the shape of the thing and
 
 Skills are markdown files the agent loads when the task matches. I split mine in two groups.
 
-The global ones travel with me to every project, and I introduced them in [the previous post](/en/blog/2026-12-02-guardrails-not-prompts):
+The global ones travel with me to every project, and I introduced them in [a previous post](/en/blog/2026-12-02-guardrails-not-prompts):
 
 - [caveman](https://github.com/JuliusBrussee/caveman), terse answers that keep every technical fact
 - [grilling](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling), interrogates my plans before any code
@@ -85,7 +85,7 @@ CURRENT_REASONS entry naming why Cucumber cannot reach it
 
 The error message tells you what to do, which is half the reason this works.
 
-This all sits at the top of [the trust pyramid from the previous post](/en/blog/2026-12-02-guardrails-not-prompts): a rule the build fails on beats a rule in prose, every time.
+This all sits at the top of [the trust pyramid from a previous post](/en/blog/2026-12-02-guardrails-not-prompts): a rule the build fails on beats a rule in prose, every time.
 
 ### An LLM harness
 

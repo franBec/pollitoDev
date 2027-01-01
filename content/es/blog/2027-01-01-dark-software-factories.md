@@ -24,7 +24,7 @@ Este post es yo ordenando esas ideas. Se hizo largo, así que sale en dos partes
 
 ## Sacate los lentes rosas
 
-Si venís codeando desde antes de la IA, puede que hayas tenido la (des)suerte de toparte con un código horrible y preguntarte "quién escribió esta porquería", solo para descubrir que fuiste vos, hace un año.
+Si venís codeando desde antes de la IA, puede que hayas tenido la (buena o mala) suerte de toparte con un código horrible y preguntarte "quién escribió esta porquería", solo para descubrir que fuiste vos, hace un año.
 
 El slop existía antes de la IA, y la mayoría parece haberse olvidado de eso.
 
@@ -44,7 +44,7 @@ Con eso fuera del camino, vamos al asunto del blog.
 
 La parte "oscura" viene de la industria. [FANUC](https://www.organizedergi.com/News/5493/robots-the-maker-of-robots-in-fanuc-s-dark-factory), el fabricante japonés de robots, hace décadas que corre fábricas atendidas por robots:
 
-> Dark factories, which are fully equipped with automatic systems and do not require human presence, are gaining more and more say in production day by day.
+> Las fábricas oscuras, totalmente equipadas con sistemas automáticos y sin necesidad de presencia humana, están ganando cada vez más protagonismo en la producción día tras día.
 
 Sin humanos en el piso, nadie necesita las luces prendidas. De ahí lo de "oscura", también llamada manufactura sin luces. [Addy Osmani](https://addyosmani.com/blog/software-factories/) señala que FANUC las corre desde 2001, y que Xiaomi abrió una propia en 2024.
 
@@ -52,17 +52,17 @@ La parte "fábrica de software" es más vieja de lo que pensás. Addy la rastrea
 
 Juntá las dos ideas y tenés el término. [Alexey Grigorev](https://aishippingblog.com/p/dark-software-factories) lo define sin vueltas:
 
-> The term "dark software factory" is a combination of two ideas: dark factories, also known as "lights-out manufacturing" and software factories.
+> El término "fábrica de software oscura" es una combinación de dos ideas: las fábricas oscuras, también conocidas como "manufactura sin luces", y las fábricas de software.
 
 La versión que pegó es de [Dan Shapiro](https://www.danshapiro.com/blog/2026/01/the-five-levels-from-spicy-autocomplete-to-the-software-factory/). Arma cinco niveles de programación asistida por IA, desde el autocomplete condimentado del nivel 0 hasta la fábrica de software en el nivel 5, y le presta el nombre de fábrica oscura a la punta:
 
-> Why Dark? Maybe you've heard of the Fanuc Dark Factory, the robot factory staffed by robots. It's dark, because it's a place where humans are neither needed nor welcome.
+> ¿Por qué oscura? Puede que hayas oído hablar de la Fanuc Dark Factory, la fábrica de robots atendida por robots. Es oscura, porque es un lugar donde los humanos no son ni necesarios ni bienvenidos.
 
 Después [Simon Willison](https://simonwillison.net/2026/Jan/28/the-five-levels/) habló con un equipo chico que realmente tiene una corriendo (resultaron ser el equipo de IA de StrongDM). Describió el patrón así:
 
-> - Nobody reviews AI-produced code, ever. They don't even look at it.
-> - The goal of the system is to prove that the system works. A huge amount of the coding agent work goes into testing and tooling and simulating related systems and running demos.
-> - The role of the humans is to design that system, to find new patterns that can help the agents work more effectively and demonstrate that the software they are building is robust and effective.
+> - Nadie revisa el código producido por IA, nunca. Ni siquiera lo miran.
+> - El objetivo del sistema es probar que el sistema funciona. Una enorme cantidad del trabajo de los coding agents va a testing, tooling, simular sistemas relacionados y correr demos.
+> - El rol de los humanos es diseñar ese sistema: encontrar nuevos patrones que ayuden a los agentes a trabajar de forma más efectiva y demostrar que el software que están construyendo es robusto y efectivo.
 
 Leé esa tercera viñeta dos veces. Los humanos no desaparecieron. Se mudaron arriba, de escribir código a diseñar la máquina que escribe código.
 
@@ -74,11 +74,11 @@ Los bloques vienen del modelo mental de Addy, apilados de chico a grande.
 
 Un loop es un agente haciendo un solo trabajo en repetición: juntar contexto, tomar una acción, chequear el resultado, y otra vez hasta que se cumple una condición. Los loops tienen que quedarse chicos. [Los 12-factor agents de HumanLayer](https://github.com/humanlayer/12-factor-agents/blob/main/content/factor-10-small-focused-agents.md) lo dice en una línea:
 
-> As context grows, LLMs are more likely to get lost or lose focus
+> A medida que crece el contexto, los LLMs son más propensos a perderse o perder el foco
 
 Mantené cada agente entre 3 y 10 pasos, 20 como mucho, y el rendimiento se queda alto. Más contexto, peores resultados.
 
-Un harness es todo lo que rodea al loop: el sandbox donde corre, las tools que puede alcanzar, la memoria que sobrevive entre corridas, y los gates que deciden qué significa "terminado". Le pasás un modelo crudo sin harness y se va a quedar girando eternamente feliz.
+Un harness es todo lo que rodea al loop: el sandbox donde corre, las tools que puede alcanzar, la memoria que sobrevive entre ejecuciones, y los gates que deciden qué significa "terminado". Le pasás un modelo crudo sin harness y se va a quedar girando eternamente feliz.
 
 Una fábrica es muchos loops con harness corriendo a la vez, alimentados por una cola de trabajo y drenados por un review gate. Alimentar la cola es una disciplina aparte. La investigación de Alexey sobre fábricas que realmente corren encontró las mismas prácticas en todos lados: tener un backlog de tareas, usar spec-driven development para refinar las tareas, y hacer que agentes verifiquen a otros agentes. El backlog importa porque los agentes no tienen memoria de largo plazo. Los specs importan porque un agente felizmente llena los huecos de una tarea vaga, solo que no como lo necesitabas.
 
@@ -86,12 +86,12 @@ Una fábrica es muchos loops con harness corriendo a la vez, alimentados por una
 
 Después viene la parte que más me importa: probar el trabajo. [Simon Willison](https://simonwillison.net/2025/Dec/18/code-proven-to-work/) repite la misma frase:
 
-> Your job is to deliver code you have proven to work.
+> Tu trabajo es entregar código que probaste que funciona.
 
 La prueba tiene que ser honesta, y ahí viven las trampas. [John Wilger](https://johnwilger.com/blog/somebody-has-to-design-the-factory/) se las encontró armando una fábrica propia:
 
 - un comando que termina sin errores no probó que hizo su trabajo: un agente puede aparentar terminar una tarea sin terminarla de verdad, así que un deploy solo cuenta como hecho cuando la URL en vivo responde
-- una aprobación no debería sobrevivir al cambio que aprobó: cuando el código cambia, el viejo LGTM describe un código que ya no existe, así que los checks se vuelven a correr después de cada cambio
+- una aprobación no debería sobrevivir al cambio que aprobó: cuando el código cambia, el visto bueno de antes describe un código que ya no existe, así que los checks se vuelven a correr después de cada cambio
 - los autores no deberían firmar su propio trabajo: la sesión que escribió el código carga sus propias suposiciones, así que un agente aparte revisa cada tarea en una sesión fresca, sin poder editar mientras juzga
 
 La última pieza es saber cuándo llamar a un humano. [Brian McQuay](https://brianmcquay.com/blog/going-dark/) construyó Sandstorm, un pipeline que lleva los tickets del backlog al merge, y su regla es decidir de antemano cuándo un agente necesita meter a una persona. El trabajo de riesgo bajo mergea solo. El de riesgo alto o ambiguo se frena y lo espera a él.
@@ -100,25 +100,25 @@ Tirá el review gate humano del todo, y esa es la fábrica oscura. Todo lo de ar
 
 ## Por qué las fábricas de software fallan
 
-[Dex Horthy, de HumanLayer](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md), escribió la versión larga de esto, y vale la lectura. La corta: se pasó a full luces apagadas en julio de 2025. Unos meses después su equipo estaba buceando por meses de código de agente sin leer intentando averiguar qué se rompió, su cofundador se pasó dos semanas en VS Code pelado sacando patrones a mano, y el proyecto terminó reescrito desde cero.
+[Dex Horthy, de HumanLayer](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md), escribió la versión larga de esto, y vale la lectura. En pocas palabras: se pasó a full luces apagadas en julio de 2025. Unos meses después su equipo estaba buceando por meses de código de agente sin leer intentando averiguar qué se rompió, su cofundador se pasó dos semanas en VS Code pelado sacando patrones a mano, y el proyecto terminó reescrito desde cero.
 
 Su diagnóstico es sobre cómo se entrenan estos modelos. Los benchmarks de código premian un aprobado o un desaprobado, uno o cero. En ese setup:
 
-> there is no penalty for eroding codebase maintainability
+> no hay penalización por erosionar la mantenibilidad del codebase
 
 Los tests pasan, cae la recompensa, y nadie mide el desorden que quedó:
 
-> Tests give you feedback in seconds, but the cost function of bad architecture is measured in weeks, months, maybe even years
+> Los tests te dan feedback en segundos, pero la función de costo de la arquitectura mala se mide en semanas, meses, quizás hasta años
 
 Y delegar el juzgar tampoco, porque juzgar es la parte difícil:
 
-> if a model could reliably tell good code from bad, it might have written the good version to begin with
+> si un modelo pudiera distinguir de forma confiable el código bueno del malo, quizás habría escrito la versión buena desde el principio
 
 Encima hay una segunda deuda. Addy la llama [comprehension debt](https://addyosmani.com/blog/comprehension-debt/): la brecha entre cuánto código existe y cuánto entiende todavía cualquier humano. Una fábrica oscura la contrae lo más rápido que puede, con los tests en verde todo el tiempo. La factura aparece cuando agregar una feature que antes tardaba minutos empieza a tardar horas, y cuando los bugs que arreglaste cinco veces vuelven por sexta.
 
 La conclusión de Dex es donde aterricé yo también:
 
-> For now, the judge is you
+> Por ahora, el juez sos vos
 
 Volvé a poner el code review. Planificá un poco de antemano, para reducir las probabilidades de un review largo y difícil. Lo que me lleva a las luces.
 
