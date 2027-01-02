@@ -98,7 +98,7 @@ El stack es Java 25, Spring Boot 4.1, Spring Modulith, Spring Security, WebClien
 
 ## De vuelta a San Juan
 
-A principios de 2027 me vuelvo a Argentina. San Juan, donde está mi mamá, es el plan. Voy a seguir trabajando remoto; Devsu fue remote-friendly desde el principio, y no veo por qué dejar eso. No descarto un trabajo local, pero va a ser difícil competir con la comodidad que tengo ahora.
+Ya estoy de vuelta en Argentina. San Juan, donde está mi mamá, es el plan. Voy a seguir trabajando remoto; Devsu fue remote-friendly desde el principio, y no veo por qué dejar eso. No descarto un trabajo local, pero va a ser difícil competir con la comodidad que tengo ahora.
 
 {{< figure src="images/about/san-juan-sunset-2022.jpg" alt="Atardecer sobre un parque en San Juan" caption="San Juan, diciembre de 2022." crop="1921x760 top" >}}
 

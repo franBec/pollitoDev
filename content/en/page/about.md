@@ -98,7 +98,7 @@ The stack is Java 25, Spring Boot 4.1, Spring Modulith, Spring Security, WebClie
 
 ## Back to San Juan
 
-At the start of 2027 I'm moving back to Argentina. San Juan, my mom's town, is the plan. I'll keep working remotely; Devsu has been remote-friendly from the beginning, and I don't see a reason to give that up. I'm not ruling out a local job, but it will be hard to beat the comfort I have now.
+I'm already back in Argentina. San Juan, my mom's town, is the plan. I'll keep working remotely; Devsu has been remote-friendly from the beginning, and I don't see a reason to give that up. I'm not ruling out a local job, but it will be hard to beat the comfort I have now.
 
 {{< figure src="images/about/san-juan-sunset-2022.jpg" alt="Sunset over a park in San Juan" caption="San Juan, December 2022." crop="1921x760 top" >}}
 
